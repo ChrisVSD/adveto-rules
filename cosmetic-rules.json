@@ -65891,11 +65891,6 @@
   },
   {
     "domains": [],
-    "selector": "div[id^=\"optidigital-adslot\"]",
-    "exception": false
-  },
-  {
-    "domains": [],
     "selector": "div[id^=\"rc-widget-\"]",
     "exception": false
   },
@@ -76156,6 +76151,20 @@
       "thefileslocker.net"
     ],
     "selector": "#hiddenLinkImg",
+    "exception": false
+  },
+  {
+    "domains": [
+      "vipotv.com"
+    ],
+    "selector": "#hide_vip:has(> .amazon-disclosure)",
+    "exception": false
+  },
+  {
+    "domains": [
+      "vipotv.com"
+    ],
+    "selector": "#hide_vip:has(> a[href^=\"https://amzn.to/\"])",
     "exception": false
   },
   {
@@ -113247,7 +113256,8 @@
     "domains": [
       "gizza.ai",
       "mixonline.com",
-      "radioworld.com"
+      "radioworld.com",
+      "thedaddy.li"
     ],
     "selector": ".site-ad",
     "exception": false
@@ -143938,6 +143948,13 @@
   },
   {
     "domains": [
+      "porn4fans.com"
+    ],
+    "selector": ".ID_live_cam_inner",
+    "exception": false
+  },
+  {
+    "domains": [
       "redgifs.com"
     ],
     "selector": ".InfoBar",
@@ -149820,6 +149837,13 @@
   },
   {
     "domains": [
+      "porn4fans.com"
+    ],
+    "selector": ".top-related-av",
+    "exception": false
+  },
+  {
+    "domains": [
       "lewdspot.com"
     ],
     "selector": ".top-sidebar",
@@ -154357,6 +154381,69 @@
   },
   {
     "domains": [
+      "53.com",
+      "adp.com",
+      "ameriprise.com",
+      "ap.com",
+      "bankofscotland.co.uk",
+      "bendigobank.com.au",
+      "betfair.com",
+      "betfair.com.au",
+      "betfair.es",
+      "bmo.com",
+      "canadiantire.ca",
+      "chase.com",
+      "cibc.com",
+      "citi.com",
+      "citibankonline.com",
+      "coastcapitalsavings.com",
+      "connectonebank.com",
+      "directpay.irs.gov",
+      "discover.com",
+      "ebay-kleinanzeigen.de",
+      "ebay.*",
+      "eftps.gov",
+      "fidelity.com",
+      "fisglobal.com",
+      "healthsafe-id.com",
+      "homedepot.com",
+      "ibanking-services.com",
+      "ingbank.pl",
+      "intuit.com",
+      "kueez.com",
+      "life360.com",
+      "mbna.ca",
+      "my100bank.com",
+      "navyfederal.org",
+      "onehealthcareid.com",
+      "optumbank.com",
+      "paddypower.com",
+      "quicken.com",
+      "royalbank.com",
+      "samsclub.com",
+      "sbisec.co.jp",
+      "sciencedirect.com",
+      "simplii.com",
+      "skyid.sky.com",
+      "sofi.com",
+      "spectrum.net",
+      "sportchek.ca",
+      "t-mobile.com",
+      "td.com",
+      "tdbank.com",
+      "tdcommercialbanking.com",
+      "tescobank.com",
+      "tiaa.org",
+      "tiaabank.com",
+      "tsb.co.uk",
+      "vedacheck.com",
+      "walmart.com"
+    ],
+    "selector": "+js(aopw, tmx_profiling_started)",
+    "exception": false
+  },
+  {
+    "domains": [
       "anikore.jp"
     ],
     "selector": "html[class^=\"loading\"]:style(visibility: visible !important;)",
@@ -154927,26 +155014,6 @@
   {
     "domains": [],
     "selector": ".widget_mailster_signup",
-    "exception": false
-  },
-  {
-    "domains": [],
-    "selector": ".widget_mc4wp_widget",
-    "exception": false
-  },
-  {
-    "domains": [],
-    "selector": ".widget_mybloglog",
-    "exception": false
-  },
-  {
-    "domains": [],
-    "selector": ".widget_pushpad_widget",
-    "exception": false
-  },
-  {
-    "domains": [],
-    "selector": ".widget_sdac_feedburner_widget",
     "exception": false
   }
 ]
