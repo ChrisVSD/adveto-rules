@@ -76995,6 +76995,13 @@
   },
   {
     "domains": [
+      "theretailbulletin.com"
+    ],
+    "selector": "#leaderbar",
+    "exception": false
+  },
+  {
+    "domains": [
       "12tomatoes.com",
       "allwomenstalk.com",
       "bloomberg.com",
@@ -85232,6 +85239,13 @@
       "sciencealert.com"
     ],
     "selector": ".ad-desktop\\:block",
+    "exception": false
+  },
+  {
+    "domains": [
+      "freeicons.io"
+    ],
+    "selector": ".ad-div",
     "exception": false
   },
   {
@@ -98800,6 +98814,13 @@
       "newser.com"
     ],
     "selector": ".fu4elsh1yd",
+    "exception": false
+  },
+  {
+    "domains": [
+      "manilatimes.net"
+    ],
+    "selector": ".full-ad",
     "exception": false
   },
   {
@@ -114268,6 +114289,7 @@
       "f1gamesetup.com",
       "ferrarichat.com",
       "ford-trucks.com",
+      "fuck-claude.vercel.app",
       "hotrodhotline.com",
       "jaguarforums.com",
       "pypi.org",
@@ -114470,7 +114492,8 @@
   },
   {
     "domains": [
-      "digitimes.com"
+      "digitimes.com",
+      "manilatimes.net"
     ],
     "selector": ".square-ad",
     "exception": false
@@ -115297,6 +115320,13 @@
       "travelhost.com"
     ],
     "selector": ".styles_headerAdSlot__f4Z0n",
+    "exception": false
+  },
+  {
+    "domains": [
+      "manilatimes.net"
+    ],
+    "selector": ".styles_headerAd__8C4l4",
     "exception": false
   },
   {
@@ -128960,6 +128990,13 @@
       "metropcs.mobi"
     ],
     "selector": "div[title=\"Advertisement\"]",
+    "exception": false
+  },
+  {
+    "domains": [
+      "zemail.me"
+    ],
+    "selector": "div[wire\\:name=\"ad-banner\"]",
     "exception": false
   },
   {
@@ -149102,6 +149139,13 @@
   },
   {
     "domains": [
+      "gayforfans.com"
+    ],
+    "selector": ".slot-band",
+    "exception": false
+  },
+  {
+    "domains": [
       "pornhub.com",
       "pornhub.org"
     ],
@@ -154984,36 +155028,6 @@
   {
     "domains": [],
     "selector": ".vf-starter",
-    "exception": false
-  },
-  {
-    "domains": [],
-    "selector": ".widget-feedburner",
-    "exception": false
-  },
-  {
-    "domains": [],
-    "selector": ".widget_al2fb",
-    "exception": false
-  },
-  {
-    "domains": [],
-    "selector": ".widget_feedburnerformwidget",
-    "exception": false
-  },
-  {
-    "domains": [],
-    "selector": ".widget_feeds",
-    "exception": false
-  },
-  {
-    "domains": [],
-    "selector": ".widget_ione-jobs_v2",
-    "exception": false
-  },
-  {
-    "domains": [],
-    "selector": ".widget_mailster_signup",
     "exception": false
   }
 ]
