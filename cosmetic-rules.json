@@ -100287,6 +100287,13 @@
   },
   {
     "domains": [
+      "thehawk.in"
+    ],
+    "selector": ".hawk-inline-ad-render",
+    "exception": false
+  },
+  {
+    "domains": [
       "tomsguide.com"
     ],
     "selector": ".hawk-main-editorialised",
@@ -101012,6 +101019,13 @@
       "deccanherald.com"
     ],
     "selector": ".hizmZ",
+    "exception": false
+  },
+  {
+    "domains": [
+      "thehawk.in"
+    ],
+    "selector": ".hk-adwrap",
     "exception": false
   },
   {
@@ -118579,6 +118593,7 @@
       "joemygod.com",
       "ryxy.online",
       "shtfplan.com",
+      "synthanatomy.com",
       "thestrongtraveller.com",
       "topcartoons.tv",
       "usmagazine.com",
@@ -127309,6 +127324,13 @@
   },
   {
     "domains": [
+      "smailpro.com"
+    ],
+    "selector": "div[data-partner=\"accszone\"]",
+    "exception": false
+  },
+  {
+    "domains": [
       "thebay.com"
     ],
     "selector": "div[data-piq-toggle=\"true\"]",
@@ -131560,6 +131582,13 @@
   },
   {
     "domains": [
+      "emag.*"
+    ],
+    "selector": ".card-item:has(.card-v2-badge-cmp > span.hidden)",
+    "exception": false
+  },
+  {
+    "domains": [
       "bws.com.au"
     ],
     "selector": ".card-list-item:has(.productTile.is-Sponsored)",
@@ -132199,6 +132228,13 @@
       "property24.com"
     ],
     "selector": ".p24_tileContainer:has([src^=\"/Content/images/Optimized/Icons/icon_tag_tile.svg?\"])",
+    "exception": false
+  },
+  {
+    "domains": [
+      "makemytrip.com"
+    ],
+    "selector": ".packageDetails > div:has(> .lv3SectionWrapper > [data-testid=\"holAdtech\"])",
     "exception": false
   },
   {
@@ -133080,6 +133116,13 @@
   },
   {
     "domains": [
+      "makemytrip.com"
+    ],
+    "selector": "[data-card-variant] a[href*=\"/hotel-details\"]:has(img[src*=\"/sponsoredtag.\"])",
+    "exception": false
+  },
+  {
+    "domains": [
       "bjs.com"
     ],
     "selector": "[data-cnstrc-recommendations=\"true\"]:has(.sponsored-products)",
@@ -133188,6 +133231,13 @@
       "noon.com"
     ],
     "selector": "[data-qa=\"widget_recommendedProducts\"]:has(svg[width=\"20\"] > path[d])",
+    "exception": false
+  },
+  {
+    "domains": [
+      "booking.com"
+    ],
+    "selector": "[data-results-container] > [role=\"listitem\"]:has([data-testid=\"webcore-carousel\"])",
     "exception": false
   },
   {
@@ -134224,6 +134274,13 @@
     "domains": [
       "booking.com"
     ],
+    "selector": "div[data-testid=\"property-card\"]:has(a[data-testid=\"title-link\"]:is([href*=\"nad_cpc=\"],[href*=\"nad_track=\"],[href*=\"nad_placement=\"],[href*=\"n%61d_id=\"]))",
+    "exception": false
+  },
+  {
+    "domains": [
+      "booking.com"
+    ],
     "selector": "div[data-testid=\"property-card\"]:has(a[href*=\"nad_id=\"])",
     "exception": false
   },
@@ -134577,6 +134634,13 @@
       "makemytrip.com"
     ],
     "selector": "li:has(> [class=\"cardInteractive\"] img[src*=\"sponsoredtag\"])",
+    "exception": false
+  },
+  {
+    "domains": [
+      "makemytrip.com"
+    ],
+    "selector": "li:has(> [role=\"button\"] > [data-testid=\"hotel-card-shell\"] img[src*=\"/sponsoredtag.\"])",
     "exception": false
   },
   {
@@ -141409,6 +141473,13 @@
       "pinterest.com"
     ],
     "selector": "div[data-grid-item]:has(a:has-text(/(Ad|Sponsored|Sponsorisé|Gesponsert|Gesponsord|Promocionado|Patrocinado|Sponsorizzato|Sponsorowane|広告|贊助內容|赞助的 Pin 图|후원 핀|ממומן|قيد الدعم|Được tài trợ|प्रायोजित|স্পনসর করা|స్పాన్సర్ చేసారు|Спонсорований)[\\u200B-\\u200D\\uFEFF]*$/))",
+    "exception": false
+  },
+  {
+    "domains": [
+      "priceline.com"
+    ],
+    "selector": "[data-testid=\"carousel-container\"] > li:has(span:has-text(/^Ad$/))",
     "exception": false
   },
   {
@@ -153919,6 +153990,18 @@
   },
   {
     "domains": [
+      "birdsandblooms.com",
+      "familyhandyman.com",
+      "rd.com",
+      "thefashionspot.com",
+      "thehealthy.com",
+      "variety.com"
+    ],
+    "selector": "+js(abort-current-inline-script, setTimeout, succeedscene.com)",
+    "exception": false
+  },
+  {
+    "domains": [
       "iphoneincanada.ca"
     ],
     "selector": "+js(acs, document.createElement, __apNoHold)",
@@ -154973,61 +155056,6 @@
   {
     "domains": [],
     "selector": ".plista-suggestions",
-    "exception": false
-  },
-  {
-    "domains": [],
-    "selector": ".ppsPopupShell",
-    "exception": false
-  },
-  {
-    "domains": [],
-    "selector": ".prev-next-article",
-    "exception": false
-  },
-  {
-    "domains": [],
-    "selector": ".prevNextPost",
-    "exception": false
-  },
-  {
-    "domains": [],
-    "selector": ".readmore-pop-up",
-    "exception": false
-  },
-  {
-    "domains": [],
-    "selector": ".recommended-flyout-wrap",
-    "exception": false
-  },
-  {
-    "domains": [],
-    "selector": ".sailthruRecommendation",
-    "exception": false
-  },
-  {
-    "domains": [],
-    "selector": ".td-more-articles-box",
-    "exception": false
-  },
-  {
-    "domains": [],
-    "selector": ".trustpilot-widget",
-    "exception": false
-  },
-  {
-    "domains": [],
-    "selector": ".upNext-container",
-    "exception": false
-  },
-  {
-    "domains": [],
-    "selector": ".vf-conversation-starter",
-    "exception": false
-  },
-  {
-    "domains": [],
-    "selector": ".vf-starter",
     "exception": false
   }
 ]
