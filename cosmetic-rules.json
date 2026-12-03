@@ -97469,6 +97469,13 @@
   },
   {
     "domains": [
+      "evsandbeyond.co.nz"
+    ],
+    "selector": ".evsb-sponsors",
+    "exception": false
+  },
+  {
+    "domains": [
       "extra.ie"
     ],
     "selector": ".ex_billboard_single",
@@ -107400,6 +107407,13 @@
   },
   {
     "domains": [
+      "openapk.net"
+    ],
+    "selector": ".oa-ad",
+    "exception": false
+  },
+  {
+    "domains": [
       "sentres.com"
     ],
     "selector": ".oax_ad_leaderboard",
@@ -117113,6 +117127,13 @@
   },
   {
     "domains": [
+      "dermnetnz.org"
+    ],
+    "selector": ".trendMD",
+    "exception": false
+  },
+  {
+    "domains": [
       "coinmarketcap.com"
     ],
     "selector": ".trending-sponsored",
@@ -123497,6 +123518,13 @@
       "topcpu.net"
     ],
     "selector": "[id^=\"topcpu_net_in_page_repeat_responsive\"][style=\"min-height: 300px;\"]",
+    "exception": false
+  },
+  {
+    "domains": [
+      "ansembed.net"
+    ],
+    "selector": "[id^=\"uix_\"]",
     "exception": false
   },
   {
@@ -154002,6 +154030,13 @@
   },
   {
     "domains": [
+      "tweaktown.com"
+    ],
+    "selector": "+js(acis, decodeURI, QS02)",
+    "exception": false
+  },
+  {
+    "domains": [
       "iphoneincanada.ca"
     ],
     "selector": "+js(acs, document.createElement, __apNoHold)",
@@ -155031,31 +155066,6 @@
   {
     "domains": [],
     "selector": ".ntfc_overlay",
-    "exception": false
-  },
-  {
-    "domains": [],
-    "selector": ".ntfc_popup",
-    "exception": false
-  },
-  {
-    "domains": [],
-    "selector": ".onesignal-bell-container",
-    "exception": false
-  },
-  {
-    "domains": [],
-    "selector": ".partage_reseaux_sociaux",
-    "exception": false
-  },
-  {
-    "domains": [],
-    "selector": ".pin-it-btn-wrapper",
-    "exception": false
-  },
-  {
-    "domains": [],
-    "selector": ".plista-suggestions",
     "exception": false
   }
 ]

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T19:23:55.579Z",
+  "generatedAt": "2026-12-03T00:34:14.066Z",
   "sources": [
     {
       "name": "priority-hosts.txt",
@@ -7,23 +7,23 @@
     },
     {
       "name": "https://easylist.to/easylist/easylist.txt",
-      "sha256": "36cf00db3e898940b75e3bdc81617bb8618750d0fcdc0c50511e35b6f5bf6278"
+      "sha256": "a3effb96899d3d2d61faca3106dac3e1d483dcc55ab0278ce0653bb1d10c48f0"
     },
     {
       "name": "https://easylist.to/easylist/easyprivacy.txt",
-      "sha256": "deb9411f90fdd8660f4462bf227f1920ad7b5f03fd8fe319cc9c9baf5d6ab867"
+      "sha256": "0230a75bd404e323bd978d9d49ee8e9b0d6f58be9b4f8d7d6f7c5e51c19a7103"
     },
     {
       "name": "https://easylist.to/easylist/fanboy-annoyance.txt",
-      "sha256": "c5df29c903287bdc35416384cfd7d0a6809b7405d1152f312a1a40b70ce9ac74"
+      "sha256": "948bba81f003b97751c748dd54881613cfd108301a9725d082d42776f4b1bcf0"
     },
     {
       "name": "https://easylist.to/easylist/fanboy-social.txt",
-      "sha256": "76d7a0d283f7cd256acc81952b61bf3b951e806b0042501ea1540f9d6d975258"
+      "sha256": "d965a6d6d05f063de37d6a95357e4f31e8259fc6c387e08872e4404e5902c928"
     },
     {
       "name": "https://secure.fanboy.co.nz/fanboy-cookiemonster.txt",
-      "sha256": "6260449ef618987d524e888ed29006feb97d2f9d960f29dd0352571eeace3dec"
+      "sha256": "10943df3c73e797ae8efefa1a38244aebe71e551c7c19a7cfe075c74d3373e83"
     },
     {
       "name": "https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts",
@@ -31,7 +31,7 @@
     },
     {
       "name": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/popupads.txt",
-      "sha256": "43ac80d47a1ca49d39b507f8a623716065c5f7eec14d2c8ab09835466c39ec74"
+      "sha256": "a265a9d213cc6a75c7116e414b7d591e9b8f569d6797b3939b342e941aa4816b"
     }
   ],
   "networkRules": 59800,
@@ -40,7 +40,7 @@
   "cosmeticRules": 25000,
   "nsfwSource": {
     "name": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/nsfw.txt",
-    "sha256": "02d9328e07a92f993faf43739e08d90d602e350bc5f97181a6bce9f7480f32c5"
+    "sha256": "929d1d583dd129b4422f5b1266f9b55cd55f8dd603c29fdd2ebaba1fa89e3def"
   },
   "nsfwRules": 29900
 }
