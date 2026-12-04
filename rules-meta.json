@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T00:34:14.066Z",
+  "generatedAt": "2026-12-04T03:14:38.227Z",
   "sources": [
     {
       "name": "priority-hosts.txt",
@@ -7,31 +7,31 @@
     },
     {
       "name": "https://easylist.to/easylist/easylist.txt",
-      "sha256": "a3effb96899d3d2d61faca3106dac3e1d483dcc55ab0278ce0653bb1d10c48f0"
+      "sha256": "50b0452d4117bf6dbc59af09fabbad105d6250f5c9718e57747801856acd7667"
     },
     {
       "name": "https://easylist.to/easylist/easyprivacy.txt",
-      "sha256": "0230a75bd404e323bd978d9d49ee8e9b0d6f58be9b4f8d7d6f7c5e51c19a7103"
+      "sha256": "4b73abb4608e41d908e4cde4bc10fe5b41450913e498b9f428d26ed261dc54de"
     },
     {
       "name": "https://easylist.to/easylist/fanboy-annoyance.txt",
-      "sha256": "948bba81f003b97751c748dd54881613cfd108301a9725d082d42776f4b1bcf0"
+      "sha256": "7e397b086b4276758e600b2ed06af6d78e36a8c9be6617e10562a981e73a3263"
     },
     {
       "name": "https://easylist.to/easylist/fanboy-social.txt",
-      "sha256": "d965a6d6d05f063de37d6a95357e4f31e8259fc6c387e08872e4404e5902c928"
+      "sha256": "33795542c4f117cc155f8cb4fa4f74197db1ca97c0fab413743d1b6217ad351d"
     },
     {
       "name": "https://secure.fanboy.co.nz/fanboy-cookiemonster.txt",
-      "sha256": "10943df3c73e797ae8efefa1a38244aebe71e551c7c19a7cfe075c74d3373e83"
+      "sha256": "a61abf6f6482e4eda48471a367ef4706f95ba716cbcda7b5afefd2fd70541e77"
     },
     {
       "name": "https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts",
-      "sha256": "e81e4f7c7bdbca3038eddefb35e32059929a8386be0a317f9f5d86a5bf68e35a"
+      "sha256": "cc5dc3789a79e52e5db1e4c961d2c90688d9814f78a8635e77e967b637908e84"
     },
     {
       "name": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/popupads.txt",
-      "sha256": "a265a9d213cc6a75c7116e414b7d591e9b8f569d6797b3939b342e941aa4816b"
+      "sha256": "d4083a072ea042dbf6df84d119aac2c85fcf0f424033a5047c3c233453bb8d0b"
     }
   ],
   "networkRules": 59800,
@@ -40,7 +40,7 @@
   "cosmeticRules": 25000,
   "nsfwSource": {
     "name": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/nsfw.txt",
-    "sha256": "929d1d583dd129b4422f5b1266f9b55cd55f8dd603c29fdd2ebaba1fa89e3def"
+    "sha256": "fa7b51b199ba64ee121127ecfbb0010987163d191d28b2fe9453b31cb324da64"
   },
   "nsfwRules": 29900
 }

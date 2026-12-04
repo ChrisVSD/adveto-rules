@@ -75243,6 +75243,13 @@
   },
   {
     "domains": [
+      "vpnjantit.com"
+    ],
+    "selector": "#evo-corner",
+    "exception": false
+  },
+  {
+    "domains": [
       "extra.ie"
     ],
     "selector": "#ex_desktop_mpu1",
@@ -120549,6 +120556,14 @@
   },
   {
     "domains": [
+      "nypost.com",
+      "pagesix.com"
+    ],
+    "selector": "[data-ad-target]",
+    "exception": false
+  },
+  {
+    "domains": [
       "androidauthority.com",
       "soundguys.com"
     ],
@@ -154020,9 +154035,11 @@
     "domains": [
       "birdsandblooms.com",
       "familyhandyman.com",
+      "krem.com",
       "rd.com",
       "thefashionspot.com",
       "thehealthy.com",
+      "vancouversun.com",
       "variety.com"
     ],
     "selector": "+js(abort-current-inline-script, setTimeout, succeedscene.com)",
@@ -155056,16 +155073,6 @@
   {
     "domains": [],
     "selector": ".klarna-banner",
-    "exception": false
-  },
-  {
-    "domains": [],
-    "selector": ".notifyjs-corner",
-    "exception": false
-  },
-  {
-    "domains": [],
-    "selector": ".ntfc_overlay",
     "exception": false
   }
 ]
