@@ -71004,13 +71004,6 @@
   },
   {
     "domains": [
-      "newser.com"
-    ],
-    "selector": "#DivStoryAdContainer",
-    "exception": false
-  },
-  {
-    "domains": [
       "satisfactory-calculator.com"
     ],
     "selector": "#DynamicInStream-Slot-1",
@@ -74104,6 +74097,13 @@
   },
   {
     "domains": [
+      "technical.city"
+    ],
+    "selector": "#button_buy_single_item_before_compare_button_click",
+    "exception": false
+  },
+  {
+    "domains": [
       "music-news.com"
     ],
     "selector": "#buy-tickets",
@@ -75138,13 +75138,6 @@
   },
   {
     "domains": [
-      "newser.com"
-    ],
-    "selector": "#divWhizzcoRightRail",
-    "exception": false
-  },
-  {
-    "domains": [
       "hometheaterreview.com"
     ],
     "selector": "#div_block-382-13",
@@ -75490,13 +75483,6 @@
       "apkmody.mobi"
     ],
     "selector": "#flirtwith-modal",
-    "exception": false
-  },
-  {
-    "domains": [
-      "editpad.org"
-    ],
-    "selector": "#floorad-wrapper",
     "exception": false
   },
   {
@@ -83742,6 +83728,13 @@
   },
   {
     "domains": [
+      "nationalreview.com"
+    ],
+    "selector": ".\\[\\&_div\\]\\:bg-bg-ads-default",
+    "exception": false
+  },
+  {
+    "domains": [
       "complex.com"
     ],
     "selector": ".\\[\\@media\\(min-width\\:520px\\)\\]\\:px-\\[20px\\]",
@@ -91630,6 +91623,13 @@
   },
   {
     "domains": [
+      "nationalreview.com"
+    ],
+    "selector": ".bg-bg-ads-default",
+    "exception": false
+  },
+  {
+    "domains": [
       "bgr.com"
     ],
     "selector": ".bg-black",
@@ -93957,6 +93957,13 @@
       "supercheats.com"
     ],
     "selector": ".cboth_sm",
+    "exception": false
+  },
+  {
+    "domains": [
+      "cryptobriefing.com"
+    ],
+    "selector": ".cbr-adband",
     "exception": false
   },
   {
@@ -97150,13 +97157,6 @@
   },
   {
     "domains": [
-      "editpad.org"
-    ],
-    "selector": ".edsec",
-    "exception": false
-  },
-  {
-    "domains": [
       "theepochtimes.com"
     ],
     "selector": ".eet-ad",
@@ -99727,6 +99727,13 @@
   },
   {
     "domains": [
+      "etvbharat.com"
+    ],
+    "selector": ".gpt-ads__wrapper",
+    "exception": false
+  },
+  {
+    "domains": [
       "di.fm"
     ],
     "selector": ".gpt-slot",
@@ -100124,10 +100131,13 @@
       "canucksarmy.com",
       "coincheckup.com",
       "dailyfaceoff.com",
+      "ffnews.com",
       "flamesnation.ca",
       "lolalytics.com",
+      "merchantseye.com",
       "oilersnation.com",
       "theleafsnation.com",
+      "tradetecheye.com",
       "xe.com"
     ],
     "selector": ".h-\\[90px\\]",
@@ -103350,13 +103360,6 @@
       "truckinginfo.com"
     ],
     "selector": ".lazy-ad-slot-wrapper",
-    "exception": false
-  },
-  {
-    "domains": [
-      "flotrack.org"
-    ],
-    "selector": ".lazy-leaderboard-container",
     "exception": false
   },
   {
@@ -107137,6 +107140,13 @@
       "chipchick.com"
     ],
     "selector": ".noskim.ntv-moap",
+    "exception": false
+  },
+  {
+    "domains": [
+      "technical.city"
+    ],
+    "selector": ".not-mobile-only",
     "exception": false
   },
   {
@@ -119010,6 +119020,13 @@
   },
   {
     "domains": [
+      "wolt.com"
+    ],
+    "selector": ".wolt-sponsored",
+    "exception": false
+  },
+  {
+    "domains": [
       "reuters.com"
     ],
     "selector": ".workspace-article-banner-module__image__F14iP",
@@ -121256,6 +121273,13 @@
       "foodnetwork.com"
     ],
     "selector": "[data-slot-type=\"ad_aside_top\"]",
+    "exception": false
+  },
+  {
+    "domains": [
+      "flotrack.org"
+    ],
+    "selector": "[data-slot]",
     "exception": false
   },
   {
@@ -123677,6 +123701,13 @@
       "adblock.turtlecute.org"
     ],
     "selector": "[role=\"link\"]",
+    "exception": false
+  },
+  {
+    "domains": [
+      "pinterest.com"
+    ],
+    "selector": "[role=\"listitem\"]:has(.box_k[class^=\"box_k margin\"] + [class^=\"box_k margin\"] span[style=\"color: var(--sema-color-text-subtle);\"])",
     "exception": false
   },
   {
@@ -128598,13 +128629,6 @@
   },
   {
     "domains": [
-      "editpad.org"
-    ],
-    "selector": "div[style=\"min-height: 300px;min-width: 300px\"]",
-    "exception": false
-  },
-  {
-    "domains": [
       "wikiwand.com"
     ],
     "selector": "div[style=\"min-height: 325px; max-width: 600px;\"]",
@@ -128671,42 +128695,6 @@
       "newser.com"
     ],
     "selector": "div[style=\"min-height:398px;\"]",
-    "exception": false
-  },
-  {
-    "domains": [
-      "etvbharat.com",
-      "flotrack.org"
-    ],
-    "selector": "div[style=\"min-width: 300px; min-height: 250px;\"]",
-    "exception": false
-  },
-  {
-    "domains": [
-      "etvbharat.com"
-    ],
-    "selector": "div[style=\"min-width: 300px; min-height: 600px;\"]",
-    "exception": false
-  },
-  {
-    "domains": [
-      "editpad.org"
-    ],
-    "selector": "div[style=\"min-width: 300px;min-height: 300px\"]",
-    "exception": false
-  },
-  {
-    "domains": [
-      "etvbharat.com"
-    ],
-    "selector": "div[style=\"min-width: 728px; min-height: 90px;\"]",
-    "exception": false
-  },
-  {
-    "domains": [
-      "technical.city"
-    ],
-    "selector": "div[style=\"padding-bottom: 20px\"] > div[style=\"min-height: 250px\"]",
     "exception": false
   },
   {
@@ -128847,13 +128835,6 @@
       "realpython.com"
     ],
     "selector": "div[style^=\"display:block;position:relative;\"]",
-    "exception": false
-  },
-  {
-    "domains": [
-      "newser.com"
-    ],
-    "selector": "div[style^=\"display:inline-block;width:728px;\"]",
     "exception": false
   },
   {
@@ -130641,13 +130622,6 @@
       "douglas.*"
     ],
     "selector": "[data-testid=\"product-overview-content-slot\"]:has(.criteo-teaser-gold__sponsored)",
-    "exception": false
-  },
-  {
-    "domains": [
-      "pinterest.*"
-    ],
-    "selector": "[role=\"listitem\"]:has(.rounding0_j.fullWidth_1f .subtle_1h.lineClamp_1q)",
     "exception": false
   },
   {
@@ -155073,6 +155047,26 @@
   {
     "domains": [],
     "selector": ".klarna-banner",
+    "exception": false
+  },
+  {
+    "domains": [],
+    "selector": ".notifyjs-corner",
+    "exception": false
+  },
+  {
+    "domains": [],
+    "selector": ".ntfc_overlay",
+    "exception": false
+  },
+  {
+    "domains": [],
+    "selector": ".ntfc_popup",
+    "exception": false
+  },
+  {
+    "domains": [],
+    "selector": ".onesignal-bell-container",
     "exception": false
   }
 ]
