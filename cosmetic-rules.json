@@ -23456,11 +23456,6 @@
   },
   {
     "domains": [],
-    "selector": ".ad-banner-300x250",
-    "exception": false
-  },
-  {
-    "domains": [],
     "selector": ".ad-banner-5",
     "exception": false
   },
@@ -41187,11 +41182,6 @@
   {
     "domains": [],
     "selector": ".advertisement-background",
-    "exception": false
-  },
-  {
-    "domains": [],
-    "selector": ".advertisement-banner",
     "exception": false
   },
   {
@@ -119215,6 +119205,13 @@
   },
   {
     "domains": [
+      "stratechery.com"
+    ],
+    "selector": ".wp-image-20421",
+    "exception": false
+  },
+  {
+    "domains": [
       "rvguide.com"
     ],
     "selector": ".wp-image-3611",
@@ -155067,6 +155064,11 @@
   {
     "domains": [],
     "selector": ".onesignal-bell-container",
+    "exception": false
+  },
+  {
+    "domains": [],
+    "selector": ".partage_reseaux_sociaux",
     "exception": false
   }
 ]
