@@ -137288,6 +137288,7 @@
   {
     "domains": [
       "foodrepublic.com",
+      "healthdigest.com",
       "hunker.com",
       "islands.com",
       "mashed.com",
@@ -144403,6 +144404,13 @@
   },
   {
     "domains": [
+      "pubjav.com"
+    ],
+    "selector": ".ads-player-300",
+    "exception": false
+  },
+  {
+    "domains": [
       "cumlouder.com"
     ],
     "selector": ".ads__block",
@@ -147932,6 +147940,15 @@
   },
   {
     "domains": [
+      "fcjav.com",
+      "javplayer.org",
+      "pubjav.com"
+    ],
+    "selector": ".mvic-ads",
+    "exception": false
+  },
+  {
+    "domains": [
       "javfor.tv",
       "javhub.net"
     ],
@@ -148385,7 +148402,8 @@
   },
   {
     "domains": [
-      "javct.net"
+      "javct.net",
+      "javplayer.org"
     ],
     "selector": ".player-ads-col",
     "exception": false
@@ -148402,6 +148420,13 @@
       "vivud.com"
     ],
     "selector": ".player-aside-banners",
+    "exception": false
+  },
+  {
+    "domains": [
+      "javplayer.org"
+    ],
+    "selector": ".player-banner",
     "exception": false
   },
   {
@@ -155054,21 +155079,6 @@
   {
     "domains": [],
     "selector": ".ntfc_overlay",
-    "exception": false
-  },
-  {
-    "domains": [],
-    "selector": ".ntfc_popup",
-    "exception": false
-  },
-  {
-    "domains": [],
-    "selector": ".onesignal-bell-container",
-    "exception": false
-  },
-  {
-    "domains": [],
-    "selector": ".partage_reseaux_sociaux",
     "exception": false
   }
 ]
