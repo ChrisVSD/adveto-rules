@@ -64091,11 +64091,6 @@
   },
   {
     "domains": [],
-    "selector": "[data-ez-name]",
-    "exception": false
-  },
-  {
-    "domains": [],
     "selector": "[data-freestar-ad][id]",
     "exception": false
   },
@@ -123704,7 +123699,7 @@
     "domains": [
       "pinterest.com"
     ],
-    "selector": "[role=\"listitem\"]:has(.box_k[class^=\"box_k margin\"] + [class^=\"box_k margin\"] span[style=\"color: var(--sema-color-text-subtle);\"])",
+    "selector": "[role=\"listitem\"]:has(.box_k[class^=\"box_k margin\"] + [class^=\"box_k margin\"] span[style^=\"color:\"])",
     "exception": false
   },
   {
@@ -130280,6 +130275,13 @@
     "domains": [
       "emag.*"
     ],
+    "selector": ".card-item:has(> .card-v2 .card-v2-badge-cmp > span.d-none)",
+    "exception": false
+  },
+  {
+    "domains": [
+      "emag.*"
+    ],
     "selector": ".card-item:has(a[href*=\"ref=sponsored_products\"])",
     "exception": false
   },
@@ -130734,6 +130736,13 @@
   },
   {
     "domains": [
+      "deliveroo.*"
+    ],
+    "selector": "div[class*=\"_suggestionBox\"] > div:has([class*=\"_uiSpanTag\"])",
+    "exception": false
+  },
+  {
+    "domains": [
       "walmart.*"
     ],
     "selector": "div[class=\"mv3 ml3 mv4-xl mh0-xl\"][data-testid=\"sp-item\"]",
@@ -130997,9 +131006,23 @@
   },
   {
     "domains": [
+      "deliveroo.*"
+    ],
+    "selector": "li:not(:has(li)):has([data-testid=\"sponsored-tag\"], [data-testid=\"sponsored-ad-tag\"])",
+    "exception": false
+  },
+  {
+    "domains": [
       "yandex.*"
     ],
     "selector": "li[class*=\"_card\"]:has(a[href^=\"https://yandex.com/search/_crpd/\"])",
+    "exception": false
+  },
+  {
+    "domains": [
+      "deliveroo.*"
+    ],
+    "selector": "li[class*=\"_cell-full-width\"]:has(h3):not(:has(a[href], [data-testid]))",
     "exception": false
   },
   {
@@ -144475,6 +144498,13 @@
   },
   {
     "domains": [
+      "javhd.today"
+    ],
+    "selector": ".adv-footer",
+    "exception": false
+  },
+  {
+    "domains": [
       "uiporn.com"
     ],
     "selector": ".adv-in-video",
@@ -154031,6 +154061,8 @@
     "domains": [
       "birdsandblooms.com",
       "familyhandyman.com",
+      "foxbusiness.com",
+      "foxnews.com",
       "krem.com",
       "rd.com",
       "thefashionspot.com",
@@ -155059,26 +155091,6 @@
   {
     "domains": [],
     "selector": ".ione-widget-jobs",
-    "exception": false
-  },
-  {
-    "domains": [],
-    "selector": ".jnews_popup_post_container",
-    "exception": false
-  },
-  {
-    "domains": [],
-    "selector": ".klarna-banner",
-    "exception": false
-  },
-  {
-    "domains": [],
-    "selector": ".notifyjs-corner",
-    "exception": false
-  },
-  {
-    "domains": [],
-    "selector": ".ntfc_overlay",
     "exception": false
   }
 ]
