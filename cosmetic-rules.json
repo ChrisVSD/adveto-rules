@@ -86806,6 +86806,7 @@
   },
   {
     "domains": [
+      "arynews.tv",
       "ians.in"
     ],
     "selector": ".add-inner",
@@ -91555,6 +91556,14 @@
       "scribd.com"
     ],
     "selector": ".between_page_portal_root",
+    "exception": false
+  },
+  {
+    "domains": [
+      "gamesradar.com",
+      "pcgamer.com"
+    ],
+    "selector": ".bf-banner",
     "exception": false
   },
   {
@@ -103601,6 +103610,13 @@
   },
   {
     "domains": [
+      "arynews.tv"
+    ],
+    "selector": ".leaderboard-ad-container",
+    "exception": false
+  },
+  {
+    "domains": [
       "cpbj.com"
     ],
     "selector": ".leaderboard-ad-section",
@@ -109558,6 +109574,13 @@
   },
   {
     "domains": [
+      "technobezz.com"
+    ],
+    "selector": ".product-recommendations-widget",
+    "exception": false
+  },
+  {
+    "domains": [
       "letsgodigital.org"
     ],
     "selector": ".product__wrapper",
@@ -112901,6 +112924,13 @@
       "coincodex.com"
     ],
     "selector": ".sidebar-4skyscraper",
+    "exception": false
+  },
+  {
+    "domains": [
+      "arynews.tv"
+    ],
+    "selector": ".sidebar-ad",
     "exception": false
   },
   {
@@ -123697,13 +123727,6 @@
   },
   {
     "domains": [
-      "pinterest.com"
-    ],
-    "selector": "[role=\"listitem\"]:has(.box_k[class^=\"box_k margin\"] + [class^=\"box_k margin\"] span[style^=\"color:\"])",
-    "exception": false
-  },
-  {
-    "domains": [
       "myanimelist.net"
     ],
     "selector": "[src*=\"/c/img/images/event/\"]",
@@ -130702,6 +130725,13 @@
   },
   {
     "domains": [
+      "instacart.*"
+    ],
+    "selector": "div:has(> [data-content-wrapper] a > picture > img[src*=\"display.instacart.com\"][alt*=\"Sponsored\"])",
+    "exception": false
+  },
+  {
+    "domains": [
       "checkfelix.com",
       "kayak.*",
       "momondo.*",
@@ -133838,6 +133868,13 @@
     "domains": [
       "pixabay.com"
     ],
+    "selector": "div:has(> div > button > div > div > img[src^=\"https://media.istockphoto.com/\"])",
+    "exception": false
+  },
+  {
+    "domains": [
+      "pixabay.com"
+    ],
     "selector": "div:has(> div > button):has(> div > div > [role=\"link\"] > img)",
     "exception": false
   },
@@ -133846,6 +133883,13 @@
       "gamepadla.com"
     ],
     "selector": "div:has(> div > div > a[href^=\"/visit/\"][href*=\"cmp=slider\"])",
+    "exception": false
+  },
+  {
+    "domains": [
+      "pixabay.com"
+    ],
+    "selector": "div:has(> div > div > button > img[src^=\"https://media.istockphoto.com/\"])",
     "exception": false
   },
   {
@@ -133930,6 +133974,13 @@
       "pixabay.com"
     ],
     "selector": "div[class*=\"SectionGroup\"] > div:has(a[href*=\"sponsored_\"])",
+    "exception": false
+  },
+  {
+    "domains": [
+      "eventbrite.com"
+    ],
+    "selector": "div[class*=\"__feedCardCell\"]:has([class*=\"EventCardPromoted\"])",
     "exception": false
   },
   {
@@ -154206,7 +154257,6 @@
       "goldderby.com",
       "golfdigest.com",
       "gulflive.com",
-      "hollywoodreporter.com",
       "indiewire.com",
       "kare11.com",
       "kcentv.com",
@@ -154231,7 +154281,6 @@
       "news.com.au",
       "newscentermaine.com",
       "newswest9.com",
-      "nj.com",
       "nydailynews.com",
       "oregonlive.com",
       "ottawacitizen.com",
@@ -154284,6 +154333,14 @@
   },
   {
     "domains": [
+      "hollywoodreporter.com",
+      "nj.com"
+    ],
+    "selector": "+js(acs, setTimeout, succeedscene.com)",
+    "exception": false
+  },
+  {
+    "domains": [
       "foxbusiness.com",
       "foxnews.com"
     ],
@@ -154325,6 +154382,7 @@
       "attackofthefanboy.com",
       "beavertonvalleytimes.com",
       "cbs8.com",
+      "cbsnews.com",
       "destructoid.com",
       "firstcoastnews.com",
       "fox2now.com",
@@ -154412,7 +154470,6 @@
   {
     "domains": [
       "247sports.com",
-      "cbsnews.com",
       "cbssports.com",
       "indiewire.com",
       "nypost.com",
@@ -154495,7 +154552,6 @@
       "muddybootsanddiamonds.com",
       "musicfeeds.com.au",
       "nationalreview.com",
-      "nj.com",
       "nordot.app",
       "nothingbutnewcastle.com",
       "nsjonline.com",
@@ -155051,46 +155107,6 @@
   {
     "domains": [],
     "selector": ".feedbackTab",
-    "exception": false
-  },
-  {
-    "domains": [],
-    "selector": ".floatingfeedback",
-    "exception": false
-  },
-  {
-    "domains": [],
-    "selector": ".fyre-notifier-container",
-    "exception": false
-  },
-  {
-    "domains": [],
-    "selector": ".grecaptcha-badge[data-style]",
-    "exception": false
-  },
-  {
-    "domains": [],
-    "selector": ".gt-popup",
-    "exception": false
-  },
-  {
-    "domains": [],
-    "selector": ".homeDonateCta",
-    "exception": false
-  },
-  {
-    "domains": [],
-    "selector": ".house-ad-wrap",
-    "exception": false
-  },
-  {
-    "domains": [],
-    "selector": ".inlinkz-widget",
-    "exception": false
-  },
-  {
-    "domains": [],
-    "selector": ".ione-widget-jobs",
     "exception": false
   }
 ]
