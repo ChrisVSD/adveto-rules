@@ -75762,6 +75762,13 @@
   },
   {
     "domains": [
+      "lamag.com"
+    ],
+    "selector": "#genesis-sidebar-primary",
+    "exception": false
+  },
+  {
+    "domains": [
       "thecountersignal.com"
     ],
     "selector": "#geo-header-ad-1",
@@ -84024,6 +84031,20 @@
   },
   {
     "domains": [
+      "cosmeticsbusiness.com"
+    ],
+    "selector": ".a1vert",
+    "exception": false
+  },
+  {
+    "domains": [
+      "cosmeticsbusiness.com"
+    ],
+    "selector": ".a1vert-inner",
+    "exception": false
+  },
+  {
+    "domains": [
       "informer.com"
     ],
     "selector": ".a2",
@@ -87149,6 +87170,7 @@
       "i24news.tv",
       "icons8.com",
       "idiva.com",
+      "indianweekender.co.nz",
       "indiatimes.com",
       "inspirock.com",
       "islamchannel.tv",
@@ -87639,6 +87661,13 @@
       "allevents.in"
     ],
     "selector": ".ads_place_right",
+    "exception": false
+  },
+  {
+    "domains": [
+      "indianweekender.co.nz"
+    ],
+    "selector": ".ads_section",
     "exception": false
   },
   {
@@ -90710,6 +90739,13 @@
       "dayspedia.com"
     ],
     "selector": ".banner--main",
+    "exception": false
+  },
+  {
+    "domains": [
+      "delfi.lt"
+    ],
+    "selector": ".banner--square",
     "exception": false
   },
   {
@@ -100251,6 +100287,13 @@
   },
   {
     "domains": [
+      "lamag.com"
+    ],
+    "selector": ".has-lg-margin-bottom:has(.mai-ad-unit)",
+    "exception": false
+  },
+  {
+    "domains": [
       "fitbook-magazine.com",
       "myhomebook-magazine.com",
       "petbook-magazine.com",
@@ -102537,6 +102580,13 @@
       "itweb.co.za"
     ],
     "selector": ".itw-ad",
+    "exception": false
+  },
+  {
+    "domains": [
+      "indianweekender.co.nz"
+    ],
+    "selector": ".iw-ad-image",
     "exception": false
   },
   {
@@ -105923,6 +105973,13 @@
       "cyberscore.live"
     ],
     "selector": ".modal-form-wrapper",
+    "exception": false
+  },
+  {
+    "domains": [
+      "cosmeticsbusiness.com"
+    ],
+    "selector": ".modal-overlay",
     "exception": false
   },
   {
@@ -130305,6 +130362,13 @@
     "domains": [
       "emag.*"
     ],
+    "selector": ".card-item:has([data-dsa-a])",
+    "exception": false
+  },
+  {
+    "domains": [
+      "emag.*"
+    ],
     "selector": ".card-item:has(a[href*=\"ref=sponsored_products\"])",
     "exception": false
   },
@@ -133466,6 +133530,13 @@
       "staples.com"
     ],
     "selector": "[role=\"complementary\"] #observer-id-temp:has(> #SKU_FeaturedProductCarousel)",
+    "exception": false
+  },
+  {
+    "domains": [
+      "pinterest.com"
+    ],
+    "selector": "[role=\"listitem\"]:has(.box_k[class^=\"box_k margin\"] + .Flex_w .box_k[class^=\"box_k margin\"] > .Flex_w > .FlexItem_w + .FlexItem_w):not(:has([href*=\"/pin/\"]))",
     "exception": false
   },
   {
@@ -137191,6 +137262,13 @@
       "bringmethenews.com"
     ],
     "selector": ".m-video-unit",
+    "exception": false
+  },
+  {
+    "domains": [
+      "lamag.com"
+    ],
+    "selector": ".mai-ad-video",
     "exception": false
   },
   {
@@ -154115,6 +154193,7 @@
       "foxbusiness.com",
       "foxnews.com",
       "krem.com",
+      "nbcsports.com",
       "rd.com",
       "thefashionspot.com",
       "thehealthy.com",
@@ -154277,7 +154356,6 @@
       "motor1.com",
       "myfoxzone.com",
       "nationalpost.com",
-      "nbcsports.com",
       "news.com.au",
       "newscentermaine.com",
       "newswest9.com",
@@ -154309,7 +154387,6 @@
       "wbir.com",
       "wcnc.com",
       "weareiowa.com",
-      "weather.com",
       "wfaa.com",
       "wfmynews2.com",
       "wgrz.com",
@@ -154429,6 +154506,7 @@
       "vibe.com",
       "wbir.com",
       "wcnc.com",
+      "weather.com",
       "wegotthiscovered.com",
       "wfaa.com",
       "wfmynews2.com",
@@ -155052,61 +155130,6 @@
   {
     "domains": [],
     "selector": "#wpfront-notification-bar-spacer",
-    "exception": false
-  },
-  {
-    "domains": [],
-    "selector": "#wpl-likebox",
-    "exception": false
-  },
-  {
-    "domains": [],
-    "selector": "#zerg-target",
-    "exception": false
-  },
-  {
-    "domains": [],
-    "selector": ".UpNext-Wrapper",
-    "exception": false
-  },
-  {
-    "domains": [],
-    "selector": ".abicon-feed",
-    "exception": false
-  },
-  {
-    "domains": [],
-    "selector": ".android-smart-banner",
-    "exception": false
-  },
-  {
-    "domains": [],
-    "selector": ".article-next-sticky",
-    "exception": false
-  },
-  {
-    "domains": [],
-    "selector": ".bbccom_text",
-    "exception": false
-  },
-  {
-    "domains": [],
-    "selector": ".block-simplenews",
-    "exception": false
-  },
-  {
-    "domains": [],
-    "selector": ".dailydeal_wrapper",
-    "exception": false
-  },
-  {
-    "domains": [],
-    "selector": ".dd_ajax_float",
-    "exception": false
-  },
-  {
-    "domains": [],
-    "selector": ".feedbackTab",
     "exception": false
   }
 ]
