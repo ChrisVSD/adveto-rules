@@ -23891,11 +23891,6 @@
   },
   {
     "domains": [],
-    "selector": ".ad-box:not(#ad-banner):not(:empty)",
-    "exception": false
-  },
-  {
-    "domains": [],
     "selector": ".ad-box_h",
     "exception": false
   },
@@ -66126,11 +66121,6 @@
   },
   {
     "domains": [],
-    "selector": ".ad-area:not(.text-ad)",
-    "exception": false
-  },
-  {
-    "domains": [],
     "selector": ".ad-placeholder:not(#filter_ads_by_classname):not(#detect_ad_empire):not(#detect):not(.adsbox)",
     "exception": false
   },
@@ -68568,14 +68558,6 @@
   },
   {
     "domains": [
-      "job.inshokuten.com",
-      "netmile.co.jp"
-    ],
-    "selector": ".ad-area:not(.text-ad)",
-    "exception": true
-  },
-  {
-    "domains": [
       "kincho.co.jp",
       "niji-gazo.com",
       "videosad.net"
@@ -68588,16 +68570,6 @@
       "ikkaku.net"
     ],
     "selector": ".ad-bottom",
-    "exception": true
-  },
-  {
-    "domains": [
-      "job.inshokuten.com",
-      "sexgr.net",
-      "webbtelescope.org",
-      "websaver.ca"
-    ],
-    "selector": ".ad-box:not(#ad-banner):not(:empty)",
     "exception": true
   },
   {
@@ -86066,6 +86038,7 @@
   },
   {
     "domains": [
+      "empireonline.com",
       "graziadaily.co.uk"
     ],
     "selector": ".adContainer--inline",
@@ -88322,17 +88295,17 @@
   },
   {
     "domains": [
-      "puzzleshq.com"
+      "empireonline.com",
+      "graziadaily.co.uk"
     ],
-    "selector": ".advertWrapper_adContainer__RxpbP",
+    "selector": ".advertWrapper-module-scss-module__d8UN5a__billboard",
     "exception": false
   },
   {
     "domains": [
-      "empireonline.com",
-      "graziadaily.co.uk"
+      "puzzleshq.com"
     ],
-    "selector": ".advertWrapper_billboard__npTvz",
+    "selector": ".advertWrapper_adContainer__RxpbP",
     "exception": false
   },
   {
@@ -89805,6 +89778,14 @@
   },
   {
     "domains": [
+      "empireonline.com",
+      "graziadaily.co.uk"
+    ],
+    "selector": ".article-module-scss-module__5a0vDq__billboard",
+    "exception": false
+  },
+  {
+    "domains": [
       "spectator.com.au"
     ],
     "selector": ".article-promo",
@@ -89898,25 +89879,11 @@
   },
   {
     "domains": [
-      "empireonline.com"
-    ],
-    "selector": ".article_adContainer--filled__vtAYe",
-    "exception": false
-  },
-  {
-    "domains": [
       "graziadaily.co.uk",
       "livefortheoutdoors.com",
       "puzzleshq.com"
     ],
     "selector": ".article_adContainer__qr_Hd",
-    "exception": false
-  },
-  {
-    "domains": [
-      "empireonline.com"
-    ],
-    "selector": ".article_billboard__X_edx",
     "exception": false
   },
   {
@@ -154411,7 +154378,8 @@
   {
     "domains": [
       "hollywoodreporter.com",
-      "nj.com"
+      "nj.com",
+      "weather.com"
     ],
     "selector": "+js(acs, setTimeout, succeedscene.com)",
     "exception": false
@@ -154506,7 +154474,6 @@
       "vibe.com",
       "wbir.com",
       "wcnc.com",
-      "weather.com",
       "wegotthiscovered.com",
       "wfaa.com",
       "wfmynews2.com",
@@ -154718,6 +154685,38 @@
       "foxnews.com"
     ],
     "selector": "+js(set-cookie-reload, admbenefits, 1)",
+    "exception": false
+  },
+  {
+    "domains": [
+      "foxbusiness.com",
+      "foxnews.com"
+    ],
+    "selector": "+js(prevent-innerHTML, *, /-logo\\.svg/i)",
+    "exception": false
+  },
+  {
+    "domains": [
+      "foxbusiness.com",
+      "foxnews.com"
+    ],
+    "selector": "+js(ra, class, div[style*=visibility], stay)",
+    "exception": false
+  },
+  {
+    "domains": [
+      "foxbusiness.com",
+      "foxnews.com"
+    ],
+    "selector": "+js(ra, style, body[style*=overflow], stay)",
+    "exception": false
+  },
+  {
+    "domains": [
+      "foxbusiness.com",
+      "foxnews.com"
+    ],
+    "selector": "+js(ra, style, html[style*=overflow], stay)",
     "exception": false
   },
   {
@@ -155130,6 +155129,11 @@
   {
     "domains": [],
     "selector": "#wpfront-notification-bar-spacer",
+    "exception": false
+  },
+  {
+    "domains": [],
+    "selector": "#wpl-likebox",
     "exception": false
   }
 ]
