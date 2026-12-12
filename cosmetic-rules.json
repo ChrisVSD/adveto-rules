@@ -78637,6 +78637,13 @@
   },
   {
     "domains": [
+      "nordstrom.com"
+    ],
+    "selector": "#product-recommendations-shelf-pdp-carousel",
+    "exception": false
+  },
+  {
+    "domains": [
       "programmerhumor.io"
     ],
     "selector": "#product-widget",
@@ -94935,6 +94942,7 @@
   {
     "domains": [
       "amateurphotographer.com",
+      "liquipedia.net",
       "sherwood.news"
     ],
     "selector": ".content-ad",
@@ -98418,6 +98426,13 @@
       "stylecraze.com"
     ],
     "selector": ".flying-carpet-wrapper",
+    "exception": false
+  },
+  {
+    "domains": [
+      "liquipedia.net"
+    ],
+    "selector": ".fo-nttax-infobox-adbox",
     "exception": false
   },
   {
@@ -133503,7 +133518,14 @@
     "domains": [
       "pinterest.com"
     ],
-    "selector": "[role=\"listitem\"]:has(.box_k[class^=\"box_k margin\"] + .Flex_w .box_k[class^=\"box_k margin\"] > .Flex_w > .FlexItem_w + .FlexItem_w):not(:has([href*=\"/pin/\"]))",
+    "selector": "[role=\"listitem\"]:has(.box_k.marginBottom50_1u > .Flex_w + .Flex_w):not(:has([href*=\"/pin/\"]))",
+    "exception": false
+  },
+  {
+    "domains": [
+      "pinterest.com"
+    ],
+    "selector": "[role=\"listitem\"]:has(.box_k.marginTop0_1u + .box_k.marginTop100_1u):not(:has([href*=\"/pin/\"]))",
     "exception": false
   },
   {
@@ -154161,6 +154183,7 @@
       "foxnews.com",
       "krem.com",
       "nbcsports.com",
+      "oregonlive.com",
       "rd.com",
       "thefashionspot.com",
       "thehealthy.com",
@@ -154175,6 +154198,13 @@
       "tweaktown.com"
     ],
     "selector": "+js(acis, decodeURI, QS02)",
+    "exception": false
+  },
+  {
+    "domains": [
+      "sacbee.com"
+    ],
+    "selector": "+js(acs, decodeURI, /Array\\.isArray.+?\\.unshift/)",
     "exception": false
   },
   {
@@ -154227,7 +154257,6 @@
       "nypost.com",
       "omg.blog",
       "order-order.com",
-      "oregonlive.com",
       "pcwelt.de",
       "pennlive.com",
       "playstationlifestyle.net",
@@ -154327,7 +154356,6 @@
       "newscentermaine.com",
       "newswest9.com",
       "nydailynews.com",
-      "oregonlive.com",
       "ottawacitizen.com",
       "ottawasun.com",
       "pcworld.com",
@@ -154403,7 +154431,6 @@
     "domains": [
       "cleveland.com",
       "fox11online.com",
-      "oregonlive.com",
       "reuters.com",
       "weartv.com"
     ],
@@ -154451,7 +154478,6 @@
       "mlive.com",
       "news8000.com",
       "newscentermaine.com",
-      "oregonlive.com",
       "pcwelt.de",
       "pennlive.com",
       "portlandtribune.com",
@@ -155114,26 +155140,6 @@
   {
     "domains": [],
     "selector": "#uservoice-feedback-tab",
-    "exception": false
-  },
-  {
-    "domains": [],
-    "selector": "#widget_detail_postlinks",
-    "exception": false
-  },
-  {
-    "domains": [],
-    "selector": "#wpd-bubble-wrapper",
-    "exception": false
-  },
-  {
-    "domains": [],
-    "selector": "#wpfront-notification-bar-spacer",
-    "exception": false
-  },
-  {
-    "domains": [],
-    "selector": "#wpl-likebox",
     "exception": false
   }
 ]
