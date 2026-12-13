@@ -66121,7 +66121,12 @@
   },
   {
     "domains": [],
-    "selector": ".ad-placeholder:not(#filter_ads_by_classname):not(#detect_ad_empire):not(#detect):not(.adsbox)",
+    "selector": ".ad-area:not(.ad-box, .text-ad)",
+    "exception": false
+  },
+  {
+    "domains": [],
+    "selector": ".ad-placeholder:not(#detect, #detect_ad_empire, #filter_ads_by_classname, .adsbox)",
     "exception": false
   },
   {
@@ -68554,6 +68559,14 @@
       "flightview.com"
     ],
     "selector": ".ad-160-600",
+    "exception": true
+  },
+  {
+    "domains": [
+      "job.inshokuten.com",
+      "netmile.co.jp"
+    ],
+    "selector": ".ad-area:not(.ad-box, .text-ad)",
     "exception": true
   },
   {
@@ -84939,6 +84952,13 @@
       "slashdot.org"
     ],
     "selector": ".ad-blocked-newsletter",
+    "exception": false
+  },
+  {
+    "domains": [
+      "idropnews.com"
+    ],
+    "selector": ".ad-box",
     "exception": false
   },
   {
@@ -126409,14 +126429,6 @@
   },
   {
     "domains": [
-      "copilot.com",
-      "copilot.microsoft.com"
-    ],
-    "selector": "div[aria-live=\"polite\"][aria-atomic=\"true\"]:has(span[data-ad-part=\"title\"])",
-    "exception": false
-  },
-  {
-    "domains": [
       "imginn.com"
     ],
     "selector": "div[class$=\"-money\"]",
@@ -127741,6 +127753,14 @@
   },
   {
     "domains": [
+      "copilot.com",
+      "copilot.microsoft.com"
+    ],
+    "selector": "div[data-testid=\"lastChatMessage\"] + div[aria-live=\"polite\"][aria-atomic=\"true\"]",
+    "exception": false
+  },
+  {
+    "domains": [
       "qwant.com"
     ],
     "selector": "div[data-testid=\"pam.container\"]",
@@ -128910,6 +128930,13 @@
       "crazygames.com"
     ],
     "selector": "div[style^=\"height: 90px;\"]",
+    "exception": false
+  },
+  {
+    "domains": [
+      "pixiv.net"
+    ],
+    "selector": "div[style^=\"height: calc\"][style$=\"max-height: 345px;\"]",
     "exception": false
   },
   {
@@ -134612,7 +134639,7 @@
     "domains": [
       "outlook.live.com"
     ],
-    "selector": "div[role=\"complementary\"][data-skip-link-name][id] div[id*=\"-\"]:has(> div:not([class]) > div[class] img[src$=\"/images/ads-olk-icon.png\"])",
+    "selector": "div[role=\"complementary\"][data-skip-link-name][id] div[id*=\"-\"]:has(> div:not([class]) > div[class] img[src*=\"/images/ads-olk-\"])",
     "exception": false
   },
   {
@@ -154405,6 +154432,7 @@
   },
   {
     "domains": [
+      "billboard.com",
       "hollywoodreporter.com",
       "nj.com",
       "weather.com"
@@ -155120,26 +155148,6 @@
   {
     "domains": [],
     "selector": "#sdac_feedburner_widget-3",
-    "exception": false
-  },
-  {
-    "domains": [],
-    "selector": "#simplereach-slide-element",
-    "exception": false
-  },
-  {
-    "domains": [],
-    "selector": "#sumotest-badge",
-    "exception": false
-  },
-  {
-    "domains": [],
-    "selector": "#uservoice-feedback",
-    "exception": false
-  },
-  {
-    "domains": [],
-    "selector": "#uservoice-feedback-tab",
     "exception": false
   }
 ]
