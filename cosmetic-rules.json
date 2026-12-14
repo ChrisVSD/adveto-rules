@@ -47186,6 +47186,11 @@
   },
   {
     "domains": [],
+    "selector": ".dd-dialog-wrapper .response__promoted",
+    "exception": false
+  },
+  {
+    "domains": [],
     "selector": ".deckAd",
     "exception": false
   },
@@ -89070,6 +89075,13 @@
   },
   {
     "domains": [
+      "apkcombo.com"
+    ],
+    "selector": ".ak-ad",
+    "exception": false
+  },
+  {
+    "domains": [
       "petitchef.com",
       "station-drivers.com",
       "tennistemple.com"
@@ -107656,6 +107668,27 @@
       "thehackernews.com"
     ],
     "selector": ".okfix",
+    "exception": false
+  },
+  {
+    "domains": [
+      "kiiitv.com"
+    ],
+    "selector": ".old-ad",
+    "exception": false
+  },
+  {
+    "domains": [
+      "kiiitv.com"
+    ],
+    "selector": ".old-taboola",
+    "exception": false
+  },
+  {
+    "domains": [
+      "kiiitv.com"
+    ],
+    "selector": ".old-universal-ad",
     "exception": false
   },
   {
@@ -144359,7 +144392,6 @@
   {
     "domains": [
       "7mmtv.sx",
-      "7tv045.com",
       "7tv047.com"
     ],
     "selector": ".a-d-block",
@@ -144464,13 +144496,6 @@
       "xnxx.com"
     ],
     "selector": ".ad-footer",
-    "exception": false
-  },
-  {
-    "domains": [
-      "javur.com"
-    ],
-    "selector": ".ad-h250",
     "exception": false
   },
   {
@@ -144944,7 +144969,6 @@
   },
   {
     "domains": [
-      "firstincest.com",
       "hentaienglish.com",
       "hentaiporno.xxx",
       "hentaitk.com"
@@ -145171,7 +145195,6 @@
       "babesmachine.com",
       "chaturbate.com",
       "daftporn.com",
-      "fboomporn.com",
       "freepornpicss.com",
       "gramateurs.com",
       "happysex.ch",
@@ -149215,7 +149238,6 @@
   {
     "domains": [
       "7mmtv.sx",
-      "7tv045.com",
       "7tv047.com"
     ],
     "selector": ".set_height_250",
@@ -149230,7 +149252,6 @@
   },
   {
     "domains": [
-      "gay-streaming.com",
       "gayvideo.me"
     ],
     "selector": ".sgpb-popup-dialog-main-div-wrapper",
@@ -149238,7 +149259,6 @@
   },
   {
     "domains": [
-      "gay-streaming.com",
       "gayvideo.me"
     ],
     "selector": ".sgpb-popup-overlay",
@@ -151698,13 +151718,6 @@
   },
   {
     "domains": [
-      "adultcomixxx.com"
-    ],
-    "selector": "[href^=\"https://join.hentaisex3d.com/\"]",
-    "exception": false
-  },
-  {
-    "domains": [
       "ryuugames.com",
       "yaoimangaonline.com"
     ],
@@ -154070,6 +154083,7 @@
       "flyfrontier.com",
       "formula1.com",
       "geizhals.de",
+      "gizmodo.com",
       "gladiatorgarageworks.com",
       "harborfreight.com",
       "hopwtr.com",
@@ -154133,6 +154147,7 @@
       "flyfrontier.com",
       "formula1.com",
       "geizhals.de",
+      "gizmodo.com",
       "gladiatorgarageworks.com",
       "harborfreight.com",
       "hopwtr.com",
@@ -154229,6 +154244,7 @@
   },
   {
     "domains": [
+      "kiiitv.com",
       "sacbee.com"
     ],
     "selector": "+js(acs, decodeURI, /Array\\.isArray.+?\\.unshift/)",
@@ -155133,21 +155149,6 @@
   {
     "domains": [],
     "selector": "#primeABBUpsell_feature_div",
-    "exception": false
-  },
-  {
-    "domains": [],
-    "selector": "#pubexchange_widget2",
-    "exception": false
-  },
-  {
-    "domains": [],
-    "selector": "#readNextWidget",
-    "exception": false
-  },
-  {
-    "domains": [],
-    "selector": "#sdac_feedburner_widget-3",
     "exception": false
   }
 ]
