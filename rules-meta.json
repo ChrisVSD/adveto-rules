@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T17:30:46.906Z",
+  "generatedAt": "2026-12-15T21:44:18.976Z",
   "sources": [
     {
       "name": "priority-hosts.txt",
@@ -7,19 +7,19 @@
     },
     {
       "name": "https://easylist.to/easylist/easylist.txt",
-      "sha256": "b296780b93877e5c9581adc5f8a1bec6296c36c115660b4beb339503e4e27cdc"
+      "sha256": "e8e75daba23e10c9e1453033e17934ce64e2e40052cca4386d2bed770a6d9486"
     },
     {
       "name": "https://easylist.to/easylist/easyprivacy.txt",
-      "sha256": "696cfbef6e65530a70d3a03deac6cf112dde2b9594b543c04e6b2bde3d869913"
+      "sha256": "08f1eeadb92e7464d3a093cdbc22701cb6b84759f827a44e7acfeffead0c21bd"
     },
     {
       "name": "https://easylist.to/easylist/fanboy-annoyance.txt",
-      "sha256": "edc6ff4fea539dc3acb3d5508c353abcde4d86215c42ce9b9a460da6a0be1d53"
+      "sha256": "c6585435a39081ed100a7899c83da857b9e0270f4052582a0429baceb7fabeb4"
     },
     {
       "name": "https://easylist.to/easylist/fanboy-social.txt",
-      "sha256": "8294619a37327b4afa27683213b06cc6c3df2ee9122ec62f79d75a253175737d"
+      "sha256": "bf5ff9f0dbb9efce164860de480096efb0cf60f404ba2000377507ef288f643f"
     },
     {
       "name": "https://secure.fanboy.co.nz/fanboy-cookiemonster.txt",
@@ -31,7 +31,7 @@
     },
     {
       "name": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/popupads.txt",
-      "sha256": "605d67e155f628b0d253cfd426ce73d43f06ecd3bbef54f7696e5738dd59cd7e"
+      "sha256": "88589e732bc03c95137c02df66bbad056a539a201de6c9b91279b85d8895ad1e"
     }
   ],
   "networkRules": 59800,
@@ -40,7 +40,7 @@
   "cosmeticRules": 25000,
   "nsfwSource": {
     "name": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/nsfw.txt",
-    "sha256": "752b1669c8c85bf5e1e63be7d1c4da57370b5d40435e0e351ccbf41169398cbb"
+    "sha256": "5b11da92c4844e6a2481d3ac6e032bd8aafd8e2a83a48d5100d25176b3d871d0"
   },
   "nsfwRules": 29900
 }

@@ -87391,6 +87391,13 @@
     "domains": [
       "nationthailand.com"
     ],
+    "selector": ".ads-inarticle-1",
+    "exception": false
+  },
+  {
+    "domains": [
+      "nationthailand.com"
+    ],
     "selector": ".ads-inarticle-2",
     "exception": false
   },
@@ -87476,6 +87483,13 @@
       "lowfuelmotorsport.com"
     ],
     "selector": ".ads-stats",
+    "exception": false
+  },
+  {
+    "domains": [
+      "nationthailand.com"
+    ],
+    "selector": ".ads-sticky-1",
     "exception": false
   },
   {
@@ -127388,6 +127402,13 @@
   },
   {
     "domains": [
+      "androidauthority.com"
+    ],
+    "selector": "div[data-deals-root]:has(> aside[aria-label=\"Trending deal\"])",
+    "exception": false
+  },
+  {
+    "domains": [
       "esmmagazine.com"
     ],
     "selector": "div[data-dfp]",
@@ -133319,7 +133340,14 @@
     "domains": [
       "maisonsdumonde.com"
     ],
-    "selector": "[data-el=\"product-card-grid\"] article:has([data-el=\"product-card__sponsored\"])",
+    "selector": "[data-el=\"product-card-grid\"] > div:has(> article [data-el=\"product-card__sponsored\"])",
+    "exception": false
+  },
+  {
+    "domains": [
+      "maisonsdumonde.com"
+    ],
+    "selector": "[data-el=\"product-recommend-carousel__complementary\"] li > article:has([data-el=\"product-card__sponsored\"]) {visibility:hidden;}",
     "exception": false
   },
   {
@@ -133578,14 +133606,14 @@
     "domains": [
       "pinterest.com"
     ],
-    "selector": "[role=\"listitem\"]:has(.box_k.marginBottom50_1u > .Flex_w + .Flex_w):not(:has([href*=\"/pin/\"]))",
+    "selector": "[role=\"listitem\"]:has(.box_k.marginBottom50_1u > .xsDisplayFlex_k + .xsDisplayFlex_k):not(:has([href*=\"/pin/\"]))",
     "exception": false
   },
   {
     "domains": [
       "pinterest.com"
     ],
-    "selector": "[role=\"listitem\"]:has(.box_k.marginTop0_1u + .box_k.marginTop100_1u):not(:has([href*=\"/pin/\"]))",
+    "selector": "[role=\"listitem\"]:has([class=\"box_k\"] + [class=\"box_k marginTop100_1u\"]):not(:has([href*=\"/pin/\"]))",
     "exception": false
   },
   {
@@ -134666,6 +134694,14 @@
       "truthsocial.com"
     ],
     "selector": "div[item=\"[object Object]\"]:has(path[d=\"M9.83333 1.83398H16.5M16.5 1.83398V8.50065M16.5 1.83398L9.83333 8.50065L6.5 5.16732L1.5 10.1673\"])",
+    "exception": false
+  },
+  {
+    "domains": [
+      "twitter.com",
+      "x.com"
+    ],
+    "selector": "div[role=\"article\"]:has([id$=\"-promoted\"])",
     "exception": false
   },
   {
@@ -154245,6 +154281,8 @@
   {
     "domains": [
       "kiiitv.com",
+      "nationalpost.com",
+      "news.com.au",
       "sacbee.com"
     ],
     "selector": "+js(acs, decodeURI, /Array\\.isArray.+?\\.unshift/)",
@@ -154361,7 +154399,6 @@
       "crazygames.com",
       "crooksandliars.com",
       "cwtv.com",
-      "deadline.com",
       "dpreview.com",
       "driving.ca",
       "edmontonjournal.com",
@@ -154372,7 +154409,6 @@
       "fox43.com",
       "fox61.com",
       "futbin.com",
-      "goldderby.com",
       "golfdigest.com",
       "gulflive.com",
       "indiewire.com",
@@ -154394,8 +154430,6 @@
       "mlive.com",
       "motor1.com",
       "myfoxzone.com",
-      "nationalpost.com",
-      "news.com.au",
       "newscentermaine.com",
       "newswest9.com",
       "nydailynews.com",
@@ -154404,8 +154438,6 @@
       "pcworld.com",
       "pennlive.com",
       "rd.com",
-      "robbreport.com",
-      "rollingstone.com",
       "sherdog.com",
       "sidereel.com",
       "silive.com",
@@ -154449,8 +154481,12 @@
   {
     "domains": [
       "billboard.com",
+      "deadline.com",
+      "goldderby.com",
       "hollywoodreporter.com",
       "nj.com",
+      "robbreport.com",
+      "rollingstone.com",
       "weather.com"
     ],
     "selector": "+js(acs, setTimeout, succeedscene.com)",
@@ -155124,31 +155160,6 @@
   {
     "domains": [],
     "selector": "#phxtags-belowcontent",
-    "exception": false
-  },
-  {
-    "domains": [],
-    "selector": "#piano_bottom_ribbon_wrapper",
-    "exception": false
-  },
-  {
-    "domains": [],
-    "selector": "#ppsPopupBgOverlay",
-    "exception": false
-  },
-  {
-    "domains": [],
-    "selector": "#prev-next-wrap",
-    "exception": false
-  },
-  {
-    "domains": [],
-    "selector": "#prev-post-wrap",
-    "exception": false
-  },
-  {
-    "domains": [],
-    "selector": "#primeABBUpsell_feature_div",
     "exception": false
   }
 ]
