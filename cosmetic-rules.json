@@ -119525,6 +119525,13 @@
   },
   {
     "domains": [
+      "wikiwand.com"
+    ],
+    "selector": ".ww-ad-space",
+    "exception": false
+  },
+  {
+    "domains": [
       "forums.ventoy.net"
     ],
     "selector": ".wwads-cn",
@@ -124930,13 +124937,6 @@
       "klarna.com"
     ],
     "selector": "a[href*=\"&clickarea=sponsored&\"]",
-    "exception": false
-  },
-  {
-    "domains": [
-      "pinterest.com"
-    ],
-    "selector": "a[href*=\"&epik=\"]",
     "exception": false
   },
   {
@@ -130981,13 +130981,6 @@
       "wayfair.*"
     ],
     "selector": "div[data-enzyme-id=\"WssBannerContainer\"]",
-    "exception": false
-  },
-  {
-    "domains": [
-      "pinterest.*"
-    ],
-    "selector": "div[data-grid-item]:has([data-test-pin-id] [data-test-id^=\"one-tap-desktop\"] > a[href^=\"http\"][rel=\"nofollow\"]):not(body > div)",
     "exception": false
   },
   {
@@ -140131,6 +140124,13 @@
       "bing.com"
     ],
     "selector": "div[class=\"ins_exp vsp\"]",
+    "exception": false
+  },
+  {
+    "domains": [
+      "github.com"
+    ],
+    "selector": "div[data-ccr-holiday-offer-card]",
     "exception": false
   },
   {
