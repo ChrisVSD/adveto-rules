@@ -120077,6 +120077,7 @@
   },
   {
     "domains": [
+      "sbs.com.au",
       "thepointsguy.com",
       "wikily.gg"
     ],
@@ -125952,6 +125953,7 @@
   },
   {
     "domains": [
+      "controllerstech.com",
       "simpleflying.com"
     ],
     "selector": "a[rel*=\"sponsored\"]",
@@ -126508,6 +126510,13 @@
       "wsj.com"
     ],
     "selector": "div[class*=\"WSJTheme--adWrapper\"]",
+    "exception": false
+  },
+  {
+    "domains": [
+      "wionews.com"
+    ],
+    "selector": "div[class*=\"_adsBlock\"]",
     "exception": false
   },
   {
@@ -131194,6 +131203,13 @@
       "deliveroo.*"
     ],
     "selector": "li[class^=\"Slide-\"]:has(div[data-testid=\"sponsored-tag\"] > p[data-testid=\"sponsored-tag-label\"])",
+    "exception": false
+  },
+  {
+    "domains": [
+      "instacart.*"
+    ],
+    "selector": "li[data-index]:has(> div[data-item-card] pv-tag)",
     "exception": false
   },
   {
@@ -154280,12 +154296,13 @@
   },
   {
     "domains": [
+      "danslescoulisses.com",
       "kiiitv.com",
       "nationalpost.com",
       "news.com.au",
       "sacbee.com"
     ],
-    "selector": "+js(acs, decodeURI, /Array\\.isArray.+?\\.unshift/)",
+    "selector": "+js(acs, decodeURI, /Array\\.isArray.+?\\.unshift|\\|pubads|blocker/)",
     "exception": false
   },
   {
@@ -155150,16 +155167,6 @@
   {
     "domains": [],
     "selector": "#onesignal-bell-container",
-    "exception": false
-  },
-  {
-    "domains": [],
-    "selector": "#onesignal-popover-container",
-    "exception": false
-  },
-  {
-    "domains": [],
-    "selector": "#phxtags-belowcontent",
     "exception": false
   }
 ]
