@@ -64056,11 +64056,6 @@
   },
   {
     "domains": [],
-    "selector": "[data-asg-ins]",
-    "exception": false
-  },
-  {
-    "domains": [],
     "selector": "[data-block-type=\"ad\"]",
     "exception": false
   },
@@ -71320,6 +71315,20 @@
   },
   {
     "domains": [
+      "searchenginejournal.com"
+    ],
+    "selector": "#SEJ_300x250_Sidebar0-parent",
+    "exception": false
+  },
+  {
+    "domains": [
+      "searchenginejournal.com"
+    ],
+    "selector": "#SEJ_300x250_Sidebar4-parent",
+    "exception": false
+  },
+  {
+    "domains": [
       "edn.com"
     ],
     "selector": "#SideBarWrap",
@@ -74300,6 +74309,13 @@
       "whocallsme.com"
     ],
     "selector": "#cnt_btm",
+    "exception": false
+  },
+  {
+    "domains": [
+      "whattomine.com"
+    ],
+    "selector": "#coinzilla_popup_wrapper",
     "exception": false
   },
   {
@@ -83812,13 +83828,6 @@
   },
   {
     "domains": [
-      "nightlight.gg"
-    ],
-    "selector": "._adContainer_jdmri_296",
-    "exception": false
-  },
-  {
-    "domains": [
       "semafor.com"
     ],
     "selector": "._adDivider_1qocf_29",
@@ -85330,6 +85339,13 @@
   },
   {
     "domains": [
+      "theblock.co"
+    ],
+    "selector": ".ad-gam-wrapper",
+    "exception": false
+  },
+  {
+    "domains": [
       "mobilesyrup.com"
     ],
     "selector": ".ad-goes-here",
@@ -85670,6 +85686,13 @@
       "mydramalist.com"
     ],
     "selector": ".ad-removal-info",
+    "exception": false
+  },
+  {
+    "domains": [
+      "theblock.co"
+    ],
+    "selector": ".ad-reserve",
     "exception": false
   },
   {
@@ -105450,6 +105473,13 @@
   },
   {
     "domains": [
+      "searchenginejournal.com"
+    ],
+    "selector": ".middle_p_txt",
+    "exception": false
+  },
+  {
+    "domains": [
       "fruitnet.com"
     ],
     "selector": ".midpageAdvert",
@@ -115321,6 +115351,13 @@
   },
   {
     "domains": [
+      "theblock.co"
+    ],
+    "selector": ".strip-ad--top",
+    "exception": false
+  },
+  {
+    "domains": [
       "stellar.ie"
     ],
     "selector": ".stuck",
@@ -123802,6 +123839,7 @@
       "dappradar.com",
       "euroweeklynews.com",
       "metro.co.uk",
+      "streamsports99.is",
       "tld-list.com",
       "twitch-tools.rootonline.de",
       "videocardz.com",
@@ -126366,6 +126404,13 @@
   },
   {
     "domains": [
+      "whattomine.com"
+    ],
+    "selector": "div.mt-3.card:has([rel*=\"sponsored\"])",
+    "exception": false
+  },
+  {
+    "domains": [
       "thehackernews.com"
     ],
     "selector": "div.rocking",
@@ -126510,6 +126555,13 @@
       "wsj.com"
     ],
     "selector": "div[class*=\"WSJTheme--adWrapper\"]",
+    "exception": false
+  },
+  {
+    "domains": [
+      "nightlight.gg"
+    ],
+    "selector": "div[class*=\"_adContainer\"]",
     "exception": false
   },
   {
@@ -130132,6 +130184,13 @@
   },
   {
     "domains": [
+      "theblock.co"
+    ],
+    "selector": ".bg-repeat-y:has-text(SPONSORED)",
+    "exception": false
+  },
+  {
+    "domains": [
       "telescopius.com"
     ],
     "selector": "tlc-ad-banner",
@@ -131203,13 +131262,6 @@
       "deliveroo.*"
     ],
     "selector": "li[class^=\"Slide-\"]:has(div[data-testid=\"sponsored-tag\"] > p[data-testid=\"sponsored-tag-label\"])",
-    "exception": false
-  },
-  {
-    "domains": [
-      "instacart.*"
-    ],
-    "selector": "li[data-index]:has(> div[data-item-card] pv-tag)",
     "exception": false
   },
   {
@@ -133615,14 +133667,7 @@
     "domains": [
       "pinterest.com"
     ],
-    "selector": "[role=\"listitem\"]:has(.box_k.marginBottom50_1u > .xsDisplayFlex_k + .xsDisplayFlex_k):not(:has([href*=\"/pin/\"]))",
-    "exception": false
-  },
-  {
-    "domains": [
-      "pinterest.com"
-    ],
-    "selector": "[role=\"listitem\"]:has([class=\"box_k\"] + [class=\"box_k marginTop100_1u\"]):not(:has([href*=\"/pin/\"]))",
+    "selector": "[role=\"listitem\"]:has(div[class=\"box_k\"] > .xsDisplayFlex_k + .xsDisplayFlex_k):not(:has([href*=\"/pin/\"]))",
     "exception": false
   },
   {
@@ -138920,7 +138965,7 @@
     "domains": [
       "m.youtube.com"
     ],
-    "selector": "ytm-rich-item-renderer > ad-slot-renderer",
+    "selector": "ytm-rich-item-renderer:has(> ad-slot-renderer)",
     "exception": false
   },
   {
@@ -146969,6 +147014,144 @@
   },
   {
     "domains": [
+      "3sumxl.com",
+      "an4lporn.com",
+      "analpornxl.com",
+      "analry.com",
+      "analrz.com",
+      "analxl.com",
+      "asianbabez.com",
+      "asianpornxl.com",
+      "asianrz.com",
+      "asianslutz.com",
+      "b1gtits.com",
+      "b4bz.com",
+      "babe4.com",
+      "babehump.com",
+      "babejizz.com",
+      "babepump.com",
+      "babexl.com",
+      "bigassz.com",
+      "bigbigtits.com",
+      "bigbumbabes.com",
+      "bigbumfun.com",
+      "bigbuttholes.com",
+      "bigbuttz.com",
+      "bigtitbitches.com",
+      "bigtitsxl.com",
+      "boinkz.com",
+      "bondageden.com",
+      "bondageluv.com",
+      "bondagenest.com",
+      "bondagetease.com",
+      "bondagevidz.com",
+      "cammadam.com",
+      "cum-porn.com",
+      "cuminstead.com",
+      "cumintime.com",
+      "cumzie.com",
+      "desiresxl.com",
+      "desiresxxx.com",
+      "dykehq.com",
+      "ebonyden.com",
+      "ebonypeek.com",
+      "ebonyplayz.com",
+      "ebtease.com",
+      "ebvids.com",
+      "extremehoes.com",
+      "extremewhores.com",
+      "f4pz.com",
+      "fapnfuck.com",
+      "fapvana.com",
+      "fetishz.com",
+      "fukxl.com",
+      "fuqster.com",
+      "fuqstick.com",
+      "fuxbee.com",
+      "fuxgrid.com",
+      "fuxhive.com",
+      "fuxstack.com",
+      "fuxxporn.com",
+      "gogoasians.com",
+      "hard3r.com",
+      "hardhoes.com",
+      "hardwhores.com",
+      "hornynest.com",
+      "hugedickz.com",
+      "hugewangs.com",
+      "humpzy.com",
+      "japflaps.com",
+      "jappornxl.com",
+      "japrz.com",
+      "jizzpov.com",
+      "kinktsy.com",
+      "lesfix.com",
+      "lesluxe.com",
+      "lesvids.com",
+      "lustles.com",
+      "m1lfs.com",
+      "matur3.com",
+      "maturekinkys.com",
+      "maturepussies.com",
+      "maturevices.com",
+      "maturexl.com",
+      "maturexy.com",
+      "milfxl.com",
+      "momxl.com",
+      "nudzilla.com",
+      "nudzr.com",
+      "p0rnd.com",
+      "p0rntv.com",
+      "p0rnvid.com",
+      "p0rnz.com",
+      "porndreamz.com",
+      "pornfant.com",
+      "pornmdd.com",
+      "porno-cum.com",
+      "pornvio.com",
+      "povpoof.com",
+      "povpow.com",
+      "povrz.com",
+      "povxl.com",
+      "pr1cks.com",
+      "public-porno.com",
+      "publicpubic.com",
+      "publicrz.com",
+      "publicxl.com",
+      "publixxx.com",
+      "pumpjap.com",
+      "pumpmilf.com",
+      "r4wd.com",
+      "s3xd.com",
+      "s3xdolls.com",
+      "sexpester.com",
+      "shagzy.com",
+      "slutr.com",
+      "smutbee.com",
+      "smutzo.com",
+      "sxey.ai",
+      "t1tz.com",
+      "thr33some.com",
+      "threesomery.com",
+      "threesomerz.com",
+      "threesomexl.com",
+      "thrupnies.com",
+      "tr4n.com",
+      "tub3d.com",
+      "tw1nk.com",
+      "v1dz.com",
+      "w1mp.com",
+      "w4nker.com",
+      "w4nkr.com",
+      "xesxy.com",
+      "xxjap.com",
+      "xxxxcum.com"
+    ],
+    "selector": ".fq-natcard",
+    "exception": false
+  },
+  {
+    "domains": [
       "xpics.me"
     ],
     "selector": ".frequently",
@@ -152748,6 +152931,144 @@
   },
   {
     "domains": [
+      "3sumxl.com",
+      "an4lporn.com",
+      "analpornxl.com",
+      "analry.com",
+      "analrz.com",
+      "analxl.com",
+      "asianbabez.com",
+      "asianpornxl.com",
+      "asianrz.com",
+      "asianslutz.com",
+      "b1gtits.com",
+      "b4bz.com",
+      "babe4.com",
+      "babehump.com",
+      "babejizz.com",
+      "babepump.com",
+      "babexl.com",
+      "bigassz.com",
+      "bigbigtits.com",
+      "bigbumbabes.com",
+      "bigbumfun.com",
+      "bigbuttholes.com",
+      "bigbuttz.com",
+      "bigtitbitches.com",
+      "bigtitsxl.com",
+      "boinkz.com",
+      "bondageden.com",
+      "bondageluv.com",
+      "bondagenest.com",
+      "bondagetease.com",
+      "bondagevidz.com",
+      "cammadam.com",
+      "cum-porn.com",
+      "cuminstead.com",
+      "cumintime.com",
+      "cumzie.com",
+      "desiresxl.com",
+      "desiresxxx.com",
+      "dykehq.com",
+      "ebonyden.com",
+      "ebonypeek.com",
+      "ebonyplayz.com",
+      "ebtease.com",
+      "ebvids.com",
+      "extremehoes.com",
+      "extremewhores.com",
+      "f4pz.com",
+      "fapnfuck.com",
+      "fapvana.com",
+      "fetishz.com",
+      "fukxl.com",
+      "fuqster.com",
+      "fuqstick.com",
+      "fuxbee.com",
+      "fuxgrid.com",
+      "fuxhive.com",
+      "fuxstack.com",
+      "fuxxporn.com",
+      "gogoasians.com",
+      "hard3r.com",
+      "hardhoes.com",
+      "hardwhores.com",
+      "hornynest.com",
+      "hugedickz.com",
+      "hugewangs.com",
+      "humpzy.com",
+      "japflaps.com",
+      "jappornxl.com",
+      "japrz.com",
+      "jizzpov.com",
+      "kinktsy.com",
+      "lesfix.com",
+      "lesluxe.com",
+      "lesvids.com",
+      "lustles.com",
+      "m1lfs.com",
+      "matur3.com",
+      "maturekinkys.com",
+      "maturepussies.com",
+      "maturevices.com",
+      "maturexl.com",
+      "maturexy.com",
+      "milfxl.com",
+      "momxl.com",
+      "nudzilla.com",
+      "nudzr.com",
+      "p0rnd.com",
+      "p0rntv.com",
+      "p0rnvid.com",
+      "p0rnz.com",
+      "porndreamz.com",
+      "pornfant.com",
+      "pornmdd.com",
+      "porno-cum.com",
+      "pornvio.com",
+      "povpoof.com",
+      "povpow.com",
+      "povrz.com",
+      "povxl.com",
+      "pr1cks.com",
+      "public-porno.com",
+      "publicpubic.com",
+      "publicrz.com",
+      "publicxl.com",
+      "publixxx.com",
+      "pumpjap.com",
+      "pumpmilf.com",
+      "r4wd.com",
+      "s3xd.com",
+      "s3xdolls.com",
+      "sexpester.com",
+      "shagzy.com",
+      "slutr.com",
+      "smutbee.com",
+      "smutzo.com",
+      "sxey.ai",
+      "t1tz.com",
+      "thr33some.com",
+      "threesomery.com",
+      "threesomerz.com",
+      "threesomexl.com",
+      "thrupnies.com",
+      "tr4n.com",
+      "tub3d.com",
+      "tw1nk.com",
+      "v1dz.com",
+      "w1mp.com",
+      "w4nker.com",
+      "w4nkr.com",
+      "xesxy.com",
+      "xxjap.com",
+      "xxxxcum.com"
+    ],
+    "selector": "a[rel*=\"sponsored\"]",
+    "exception": false
+  },
+  {
+    "domains": [
       "rule34.xxx",
       "slixa.com"
     ],
@@ -155127,46 +155448,6 @@
   {
     "domains": [],
     "selector": "#hellobar-takeover",
-    "exception": false
-  },
-  {
-    "domains": [],
-    "selector": "#hellobar-wrapper",
-    "exception": false
-  },
-  {
-    "domains": [],
-    "selector": "#hellobar_container",
-    "exception": false
-  },
-  {
-    "domains": [],
-    "selector": "#jbb_widget_customizable",
-    "exception": false
-  },
-  {
-    "domains": [],
-    "selector": "#meebo-iframe",
-    "exception": false
-  },
-  {
-    "domains": [],
-    "selector": "#mvp-prev-next-wrap",
-    "exception": false
-  },
-  {
-    "domains": [],
-    "selector": "#noti_msg",
-    "exception": false
-  },
-  {
-    "domains": [],
-    "selector": "#oneSignalBell",
-    "exception": false
-  },
-  {
-    "domains": [],
-    "selector": "#onesignal-bell-container",
     "exception": false
   }
 ]
