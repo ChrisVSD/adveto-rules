@@ -82261,6 +82261,13 @@
   },
   {
     "domains": [
+      "finance.biggo.com"
+    ],
+    "selector": ".AdSlot_container__FaFmg",
+    "exception": false
+  },
+  {
+    "domains": [
       "eliteprospects.com"
     ],
     "selector": ".AdSlot_rectangle__HUBWN",
@@ -110231,6 +110238,13 @@
   },
   {
     "domains": [
+      "mycoloradoparks.com"
+    ],
+    "selector": ".pt-header-offset",
+    "exception": false
+  },
+  {
+    "domains": [
       "steamladder.com"
     ],
     "selector": ".pt-large",
@@ -136902,6 +136916,7 @@
       "gizmodo.com",
       "headlinesplus.com",
       "lgbtqnation.com",
+      "mycoloradoparks.com",
       "space.com"
     ],
     "selector": ".aspect-video",
@@ -142579,6 +142594,13 @@
       "hindustantimes.com"
     ],
     "selector": "body {padding-top:0;}",
+    "exception": false
+  },
+  {
+    "domains": [
+      "hltv.org"
+    ],
+    "selector": "body[data-href] {background-image:none;}",
     "exception": false
   },
   {
@@ -155433,21 +155455,6 @@
   {
     "domains": [],
     "selector": "#feedburneremailwidget-3",
-    "exception": false
-  },
-  {
-    "domains": [],
-    "selector": "#gc_message_bar",
-    "exception": false
-  },
-  {
-    "domains": [],
-    "selector": "#hellobar-container",
-    "exception": false
-  },
-  {
-    "domains": [],
-    "selector": "#hellobar-takeover",
     "exception": false
   }
 ]
