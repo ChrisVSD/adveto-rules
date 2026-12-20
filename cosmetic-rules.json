@@ -87679,6 +87679,13 @@
   },
   {
     "domains": [
+      "ximitimes.com"
+    ],
+    "selector": ".ads_ads",
+    "exception": false
+  },
+  {
+    "domains": [
       "wionews.com"
     ],
     "selector": ".ads_adsBlock__8hCp1",
@@ -92834,6 +92841,13 @@
       "imgtaxi.com"
     ],
     "selector": ".bottom_abs",
+    "exception": false
+  },
+  {
+    "domains": [
+      "ximitimes.com"
+    ],
+    "selector": ".bottom_fixad",
     "exception": false
   },
   {
@@ -98142,6 +98156,13 @@
       "motor1.com"
     ],
     "selector": ".featured__apb",
+    "exception": false
+  },
+  {
+    "domains": [
+      "ximitimes.com"
+    ],
+    "selector": ".featuredb_ad",
     "exception": false
   },
   {
@@ -107078,6 +107099,20 @@
       "washingtoninformer.com"
     ],
     "selector": ".newspack_global_ad",
+    "exception": false
+  },
+  {
+    "domains": [
+      "offframe.com"
+    ],
+    "selector": ".newspaper-ad-midscroll",
+    "exception": false
+  },
+  {
+    "domains": [
+      "offframe.com"
+    ],
+    "selector": ".newspaper-ad-topscroll",
     "exception": false
   },
   {
@@ -126029,6 +126064,7 @@
     "domains": [
       "downforeveryoneorjustme.com",
       "eupersonalfinance.eu",
+      "majorgeeks.com",
       "useragents.me"
     ],
     "selector": "a[rel=\"sponsored\"]",
@@ -135128,6 +135164,13 @@
       "thehansindia.com"
     ],
     "selector": "section:has(> [class*=\"level_ad\"])",
+    "exception": false
+  },
+  {
+    "domains": [
+      "wallapop.com"
+    ],
+    "selector": "section:has(> article [class*=\"_RetrievalItemCard__highlighted\"])",
     "exception": false
   },
   {
@@ -155425,36 +155468,6 @@
   {
     "domains": [],
     "selector": "#feedback-bottomentry",
-    "exception": false
-  },
-  {
-    "domains": [],
-    "selector": "#feedback_callout",
-    "exception": false
-  },
-  {
-    "domains": [],
-    "selector": "#feedback_widget_tab",
-    "exception": false
-  },
-  {
-    "domains": [],
-    "selector": "#feedbacklinktab",
-    "exception": false
-  },
-  {
-    "domains": [],
-    "selector": "#feedburner_left",
-    "exception": false
-  },
-  {
-    "domains": [],
-    "selector": "#feedburner_right",
-    "exception": false
-  },
-  {
-    "domains": [],
-    "selector": "#feedburneremailwidget-3",
     "exception": false
   }
 ]
