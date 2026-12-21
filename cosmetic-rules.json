@@ -99251,6 +99251,13 @@
   },
   {
     "domains": [
+      "carsauce.com"
+    ],
+    "selector": ".gam-ad-responsive",
+    "exception": false
+  },
+  {
+    "domains": [
       "invezz.com"
     ],
     "selector": ".gam-ad-slot",
@@ -104110,6 +104117,13 @@
       "radio.net"
     ],
     "selector": ".lg\\:h-\\[270px\\]",
+    "exception": false
+  },
+  {
+    "domains": [
+      "lawcommentary.com"
+    ],
+    "selector": ".lg\\:h-\\[300px\\]",
     "exception": false
   },
   {
@@ -109153,6 +109167,13 @@
       "hagerty.com"
     ],
     "selector": ".placements",
+    "exception": false
+  },
+  {
+    "domains": [
+      "lawcommentary.com"
+    ],
+    "selector": ".placements-fade-in",
     "exception": false
   },
   {
@@ -120293,6 +120314,13 @@
   },
   {
     "domains": [
+      "dailymotion.com"
+    ],
+    "selector": "[class*=\"WatchingDiscoveryDesktop__adSection___\"]",
+    "exception": false
+  },
+  {
+    "domains": [
       "jagranjosh.com"
     ],
     "selector": "[class*=\"_AdColl_\"]",
@@ -124398,6 +124426,13 @@
   },
   {
     "domains": [
+      "carsauce.com"
+    ],
+    "selector": "[style=\"min-height: 250px; height: 250px;\"]",
+    "exception": false
+  },
+  {
+    "domains": [
       "africam.com"
     ],
     "selector": "[style=\"min-height: 250px;\"]",
@@ -125377,6 +125412,13 @@
       "kickasstorrents.to"
     ],
     "selector": "a[href^=\"/download/\"]",
+    "exception": false
+  },
+  {
+    "domains": [
+      "csst.at"
+    ],
+    "selector": "a[href^=\"/go/\"]",
     "exception": false
   },
   {
@@ -155438,36 +155480,6 @@
   {
     "domains": [],
     "selector": "#ac-lre-player",
-    "exception": false
-  },
-  {
-    "domains": [],
-    "selector": "#ac-lre-player-ph",
-    "exception": false
-  },
-  {
-    "domains": [],
-    "selector": "#amp-smart-banner-download",
-    "exception": false
-  },
-  {
-    "domains": [],
-    "selector": "#article_sharing_footer",
-    "exception": false
-  },
-  {
-    "domains": [],
-    "selector": "#cxense_widget",
-    "exception": false
-  },
-  {
-    "domains": [],
-    "selector": "#envato-widget",
-    "exception": false
-  },
-  {
-    "domains": [],
-    "selector": "#feedback-bottomentry",
     "exception": false
   }
 ]
