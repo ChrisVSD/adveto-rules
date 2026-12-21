@@ -150,3 +150,12 @@
 /widget/ads.
 ||rtbbhub.com^
 ||webls.net^
+
+! Gaps found with adblock testers
+||insights.hotjar.com^
+||mouseflow.com^
+||freshmarketer.com^
+||luckyorange.com^
+||upload.luckyorange.net^
+||api.bugsnag.com^
+||notify.bugsnag.com^
