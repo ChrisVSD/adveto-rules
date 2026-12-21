@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T08:25:23.742Z",
+  "generatedAt": "2026-12-21T08:59:48.948Z",
   "sources": [
     {
       "name": "priority-hosts.txt",
@@ -7,19 +7,19 @@
     },
     {
       "name": "https://easylist.to/easylist/easylist.txt",
-      "sha256": "a07b37eb1d6eb17c1dc4d6b45e6f9f70d41120158f702aeed84f4a1380bb9dd7"
+      "sha256": "1c3836c8cab15687421308024b0a4125e4425485142e27127d3f5f37c5dce9df"
     },
     {
       "name": "https://easylist.to/easylist/easyprivacy.txt",
-      "sha256": "ef90f9429445a114c2ee4430976448736e630809deef6d4b8d5bfc3266bd2b18"
+      "sha256": "1fdb921b0eb05be4e3b60513aa41d1b228b2e78c2cfdf96d0d40426da31ec294"
     },
     {
       "name": "https://easylist.to/easylist/fanboy-annoyance.txt",
-      "sha256": "555fdeb9b510f6f13d4df1bf712a45a7656fd6d1dc74fa9f04e6757247298ed6"
+      "sha256": "3800926c1bfd2aaeeee76a6e90d751db1a9b32200d436f76ab93c5d13926fc53"
     },
     {
       "name": "https://easylist.to/easylist/fanboy-social.txt",
-      "sha256": "15a3ce1fea212808b9d55fec62c995169d0ceb2cb3b7a6d42fb4b9bb2937cd31"
+      "sha256": "e723a6bad02391d711d017a28c57c22fbc25d45c7c6e5bf7c7c4cff3ee12d6ea"
     },
     {
       "name": "https://secure.fanboy.co.nz/fanboy-cookiemonster.txt",
