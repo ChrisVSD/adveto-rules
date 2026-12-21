@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T08:22:39.911Z",
+  "generatedAt": "2026-12-21T08:25:23.742Z",
   "sources": [
     {
       "name": "priority-hosts.txt",
@@ -7,15 +7,15 @@
     },
     {
       "name": "https://easylist.to/easylist/easylist.txt",
-      "sha256": "586b90c5bcf751aec64de968be5f0334cf49dd0438f538365c8106c6bc18c6da"
+      "sha256": "a07b37eb1d6eb17c1dc4d6b45e6f9f70d41120158f702aeed84f4a1380bb9dd7"
     },
     {
       "name": "https://easylist.to/easylist/easyprivacy.txt",
-      "sha256": "301720c7d8e2624e15759e88b45dfc6feeb4e7aa98b285be5b562f9320a5894d"
+      "sha256": "ef90f9429445a114c2ee4430976448736e630809deef6d4b8d5bfc3266bd2b18"
     },
     {
       "name": "https://easylist.to/easylist/fanboy-annoyance.txt",
-      "sha256": "27c31f84955b48f1a568527cb30b2580d9e625990a935596aafe2ddd8831f14e"
+      "sha256": "555fdeb9b510f6f13d4df1bf712a45a7656fd6d1dc74fa9f04e6757247298ed6"
     },
     {
       "name": "https://easylist.to/easylist/fanboy-social.txt",
