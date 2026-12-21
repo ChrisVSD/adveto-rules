@@ -7,6 +7,7 @@ on:
     paths:
       - .github/workflows/update-rules.yml
       - tools/build-rules.mjs
+      - tools/build-rules-v2.mjs
       - priority-hosts.txt
   schedule:
     - cron: "17 2 * * *"
@@ -33,6 +34,9 @@ jobs:
 
       - name: Build rules
         run: node tools/build-rules.mjs
+
+      - name: Build compact rules (1.7.0+)
+        run: node tools/build-rules-v2.mjs
 
       - name: Validate generated rules
         run: |
@@ -62,7 +66,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add rules.json rules-extra.json rules-nsfw.json cosmetic-rules.json rules-meta.json
+          git add rules.json rules-extra.json rules-nsfw.json cosmetic-rules.json rules-meta.json rules-v2.json rules-v2-extra.json
           if git diff --cached --quiet; then
             echo "No rule changes"
           else
