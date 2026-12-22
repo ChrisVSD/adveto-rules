@@ -6571,6 +6571,11 @@
   },
   {
     "domains": [],
+    "selector": "#adsMiddle",
+    "exception": false
+  },
+  {
+    "domains": [],
     "selector": "#adsMobileFixed",
     "exception": false
   },
@@ -64206,6 +64211,11 @@
   },
   {
     "domains": [],
+    "selector": "[href^=\"https://affil.trezor.io\"]",
+    "exception": false
+  },
+  {
+    "domains": [],
     "selector": "[href^=\"https://affiliate.fastcomet.com/\"] > img",
     "exception": false
   },
@@ -69095,6 +69105,13 @@
   },
   {
     "domains": [
+      "twitter-kentei-2026.pages.dev"
+    ],
+    "selector": ".adbox",
+    "exception": true
+  },
+  {
+    "domains": [
       "weatherwx.com"
     ],
     "selector": ".adbutton",
@@ -69420,6 +69437,13 @@
       "kmsv.jp"
     ],
     "selector": ".adtitle",
+    "exception": true
+  },
+  {
+    "domains": [
+      "twitter-kentei-2026.pages.dev"
+    ],
+    "selector": ".adtop",
     "exception": true
   },
   {
@@ -80849,7 +80873,8 @@
       "computips.org",
       "techlife.com",
       "technipages.com",
-      "tennews.in"
+      "tennews.in",
+      "voiceoverherald.com"
     ],
     "selector": "#text-5",
     "exception": false
@@ -85095,6 +85120,7 @@
       "cc.com",
       "ccjdigital.com",
       "centralbucksnews.com",
+      "cybo.com",
       "dailytrust.com",
       "delish.com",
       "downbeach.com",
@@ -86717,6 +86743,7 @@
       "interglot.com",
       "news18.com",
       "pricespy.co.nz",
+      "skylinewebcams.com",
       "sourcedigit.com",
       "telegraphindia.com"
     ],
@@ -88155,6 +88182,13 @@
       "motorauthority.com"
     ],
     "selector": ".adv-spacer",
+    "exception": false
+  },
+  {
+    "domains": [
+      "worldcam.eu"
+    ],
+    "selector": ".adv-webcam-wrapper",
     "exception": false
   },
   {
@@ -94363,6 +94397,20 @@
   },
   {
     "domains": [
+      "cryptonomist.ch"
+    ],
+    "selector": ".cn-aff",
+    "exception": false
+  },
+  {
+    "domains": [
+      "cryptonomist.ch"
+    ],
+    "selector": ".cn-sec--partner",
+    "exception": false
+  },
+  {
+    "domains": [
       "thisismoney.co.uk"
     ],
     "selector": ".cnr5",
@@ -98599,6 +98647,13 @@
   },
   {
     "domains": [
+      "crypto.news"
+    ],
+    "selector": ".footer-sticky-placeholder",
+    "exception": false
+  },
+  {
+    "domains": [
       "searchcommander.com"
     ],
     "selector": ".footer-widget",
@@ -101307,6 +101362,13 @@
       "merriam-webster.com"
     ],
     "selector": ".home-redesign-ad",
+    "exception": false
+  },
+  {
+    "domains": [
+      "theblock.co"
+    ],
+    "selector": ".home-sponsored",
     "exception": false
   },
   {
@@ -117994,6 +118056,20 @@
   },
   {
     "domains": [
+      "voiceoverherald.com"
+    ],
+    "selector": ".ves-hdr",
+    "exception": false
+  },
+  {
+    "domains": [
+      "voiceoverherald.com"
+    ],
+    "selector": ".vesad",
+    "exception": false
+  },
+  {
+    "domains": [
       "forbes.com"
     ],
     "selector": ".vestpocket",
@@ -118282,6 +118358,13 @@
       "hentaihaven.xxx"
     ],
     "selector": ".vrav_a_pc",
+    "exception": false
+  },
+  {
+    "domains": [
+      "voiceoverherald.com"
+    ],
+    "selector": ".vrds-widget",
     "exception": false
   },
   {
@@ -121457,6 +121540,13 @@
   },
   {
     "domains": [
+      "crypto.news"
+    ],
+    "selector": "[data-rail-corner]",
+    "exception": false
+  },
+  {
+    "domains": [
       "arkadium.com"
     ],
     "selector": "[data-rail-widgets-below-ads]",
@@ -121820,6 +121910,13 @@
       "mirror.co.uk"
     ],
     "selector": "[data-testid=\"affiliate-contents-embed\"]",
+    "exception": false
+  },
+  {
+    "domains": [
+      "xrpscan.com"
+    ],
+    "selector": "[data-testid=\"banner-ad\"]",
     "exception": false
   },
   {
@@ -128519,6 +128616,13 @@
   },
   {
     "domains": [
+      "onejailbreak.com"
+    ],
+    "selector": "div[id^=\"slot-in-article-\"]",
+    "exception": false
+  },
+  {
+    "domains": [
       "smallnetbuilder.com"
     ],
     "selector": "div[id^=\"snb-\"]",
@@ -130279,6 +130383,13 @@
       "theblock.co"
     ],
     "selector": ".bg-repeat-y:has-text(SPONSORED)",
+    "exception": false
+  },
+  {
+    "domains": [
+      "theblock.co"
+    ],
+    "selector": ".text-center:has-text(Advertisement)",
     "exception": false
   },
   {
@@ -155207,6 +155318,13 @@
   },
   {
     "domains": [
+      "cbssports.com"
+    ],
+    "selector": "+js(rmnt, script, loadAdmiralScript)",
+    "exception": false
+  },
+  {
+    "domains": [
       "cbssports.com",
       "gbatemp.net",
       "news.com.au",
@@ -155359,127 +155477,6 @@
       "nicovideo.jp"
     ],
     "selector": "+js(no-fetch-if, stella)",
-    "exception": false
-  },
-  {
-    "domains": [
-      "nicovideo.jp"
-    ],
-    "selector": "+js(no-xhr-if, stella)",
-    "exception": false
-  },
-  {
-    "domains": [
-      "abema.tv"
-    ],
-    "selector": "^script:has-text(NREUM)",
-    "exception": false
-  },
-  {
-    "domains": [
-      "abema.tv"
-    ],
-    "selector": "+js(rmnt, script, NREUM)",
-    "exception": false
-  },
-  {
-    "domains": [
-      "e-begin.jp"
-    ],
-    "selector": ".inviewSection:not(.is-show):style(transform: translateY(0) !important; opacity: 1 !important;)",
-    "exception": false
-  },
-  {
-    "domains": [
-      "mustar.meitetsu.co.jp"
-    ],
-    "selector": "body[style=\"opacity: 0;\"]:style(opacity: 1 !important;)",
-    "exception": false
-  },
-  {
-    "domains": [
-      "coomer.st",
-      "kemono.cr",
-      "official.coomer.com.co"
-    ],
-    "selector": "+js(set-local-storage-item, plausible_ignore, true)",
-    "exception": false
-  },
-  {
-    "domains": [
-      "ncbi.nlm.nih.gov"
-    ],
-    "selector": "+js(set, ncbi.sg, {})",
-    "exception": false
-  },
-  {
-    "domains": [
-      "ncbi.nlm.nih.gov"
-    ],
-    "selector": "+js(set, ncbi.sg.ping, noopFunc)",
-    "exception": false
-  },
-  {
-    "domains": [
-      "bitdefender.com"
-    ],
-    "selector": "body[style=\"opacity: 0;\"]:style(opacity: 1 !important;)",
-    "exception": false
-  },
-  {
-    "domains": [
-      "x.com"
-    ],
-    "selector": "+js(no-xhr-if, /i/api/1.1/flow/viewer.json)",
-    "exception": false
-  },
-  {
-    "domains": [
-      "aliexpress.com",
-      "aliexpress.ru",
-      "aliexpress.us"
-    ],
-    "selector": "+js(set, OfflineAudioContext, undefined)",
-    "exception": false
-  },
-  {
-    "domains": [
-      "aliexpress.com",
-      "aliexpress.ru",
-      "aliexpress.us"
-    ],
-    "selector": "+js(set, navigator.bluetooth, undefined)",
-    "exception": false
-  },
-  {
-    "domains": [
-      "search.rakuten.co.jp"
-    ],
-    "selector": "+js(aeld, mouseup, sendClickEvent)",
-    "exception": false
-  },
-  {
-    "domains": [
-      "ekitan.com"
-    ],
-    "selector": "+js(set, executeImpressionTicketTracking, noopFunc)",
-    "exception": false
-  },
-  {
-    "domains": [
-      "ekitan.com"
-    ],
-    "selector": "+js(set, initHomesTracking, noopFunc)",
-    "exception": false
-  },
-  {
-    "domains": [],
-    "selector": "#FooterboardMobile",
-    "exception": false
-  },
-  {
-    "domains": [],
-    "selector": "#ac-lre-player",
     "exception": false
   }
 ]
