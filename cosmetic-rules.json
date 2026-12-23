@@ -122250,6 +122250,13 @@
   },
   {
     "domains": [
+      "animesuperhero.com"
+    ],
+    "selector": "[data-widget-key=\"monuadsafterspotlight\"]",
+    "exception": false
+  },
+  {
+    "domains": [
       "forum.ragezone.com"
     ],
     "selector": "[data-widget-key=\"widget_partners\"]",
@@ -139146,6 +139153,13 @@
   },
   {
     "domains": [
+      "youtube.com"
+    ],
+    "selector": ".ytp-timely-shelf-overlay",
+    "exception": false
+  },
+  {
+    "domains": [
       "m.youtube.com"
     ],
     "selector": "lazy-list > ad-slot-renderer",
@@ -154818,6 +154832,7 @@
       "nbcsports.com",
       "oregonlive.com",
       "rd.com",
+      "tasteofhome.com",
       "thefashionspot.com",
       "thehealthy.com",
       "vancouversun.com",
@@ -155463,20 +155478,6 @@
       "fedex.com"
     ],
     "selector": "+js(set-local-storage-item, fdx_enable_new_detail_page, true)",
-    "exception": false
-  },
-  {
-    "domains": [
-      "mwed.jp"
-    ],
-    "selector": "+js(acs, document.createElement, keen-tracking)",
-    "exception": false
-  },
-  {
-    "domains": [
-      "nicovideo.jp"
-    ],
-    "selector": "+js(no-fetch-if, stella)",
     "exception": false
   }
 ]
