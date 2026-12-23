@@ -1,6 +1,9 @@
 // Compact rules for Vetoly 1.7.0+: writes rules-v2.json and rules-v2-extra.json.
 // The old build-rules.mjs stays as is, for users who still run 1.6.9.
 import fs from "node:fs/promises";
+import os from "node:os";
+import path from "node:path";
+import { execFileSync } from "node:child_process";
 
 const EASY = ["easylist/easylist", "easylist/easyprivacy", "easylist/fanboy-annoyance", "easylist/fanboy-social"]
   .map(n => `https://easylist.to/${n}.txt`).concat("https://secure.fanboy.co.nz/fanboy-cookiemonster.txt");
@@ -94,8 +97,124 @@ async function download(url) {
   return response.text();
 }
 
-export async function write(sources) {
-  const rules = build(sources);
+// Regional lists: [GitHub repository, files to read].
+const REGIONAL = [
+  ["easylist/easylistgermany", /^easylistgermany\/.*\.txt$/], ["easylist/listefr", /^liste_fr\.txt$/],
+  ["easylist/easylistitaly", /^easylistitaly\/.*\.txt$/], ["easylist/easylistspanish", /^easylistspanish\/.*\.txt$/],
+  ["easylist/easylistportuguese", /^easylistportuguese\/.*\.txt$/], ["easylist/easylistdutch", /^easylistdutch\/.*\.txt$/],
+  ["easylist/ruadlist", /^advblock\/.*\.txt$/], ["easylist/listear", /^Liste_AR\.txt$/],
+  ["easylist/easylistchina", /^easylistchina\.txt$/], ["easylist/easylisthebrew", /^EasyListHebrew\.txt$/],
+  ["k2jp/abp-japanese-filters", /^abpjf\.txt$/], ["ABPindo/indonesianadblockrules", /^src\/advert.*\.txt$/],
+  ["List-KR/List-KR", /^filterslists\/.*filters-share\/.*\.txt$/], ["abpvn/abpvn", /^filter\/abpvn[^\/]*\.txt$/],
+  ["kargig/greek-adblockplus-filter", /^void-gr-filters\.txt$/]
+];
+export const EXTRA = `||gazzetta.gr/sites/default/files/promos/
+##a[rel~="sponsored"]:has(img)`;
+const PROCEDURAL = /^\+js|^\^|:-abp-|:has-text|:style\(|:upward|:matches|:xpath|:contains|:remove|:min-text|:others|:watch-attr|[{};]/;
+
+export async function regional() {
+  const texts = [];
+  for (const [repo, wanted] of REGIONAL) {
+    try {
+      const dir = await fs.mkdtemp(path.join(os.tmpdir(), "list-"));
+      const response = await fetch(`https://codeload.github.com/${repo}/tar.gz/HEAD`, { signal: AbortSignal.timeout(60000) });
+      if (!response.ok) throw new Error(`HTTP ${response.status}`);
+      await fs.writeFile(`${dir}.tgz`, Buffer.from(await response.arrayBuffer()));
+      execFileSync("tar", ["xzf", `${dir}.tgz`, "-C", dir, "--strip-components=1"]);
+      const files = (await fs.readdir(dir, { recursive: true })).filter(name => wanted.test(name)).sort();
+      let text = "";
+      for (const name of files) text += await fs.readFile(path.join(dir, name), "utf8") + "\n";
+      console.log(`${repo}: ${files.length} files, ${text.split("\n").length} lines`);
+      if (files.length) texts.push(text);
+    } catch (error) {
+      console.warn(`Skipping ${repo}: ${error.message}`);
+    }
+  }
+  return texts;
+}
+
+// Sites whose own traffic must never be blocked by a regional list.
+const POPULAR = ("google.com youtube.com googlevideo.com ytimg.com gstatic.com googleapis.com googleusercontent.com ggpht.com " +
+  "facebook.com fbcdn.net instagram.com whatsapp.com twitter.com x.com amazon.com amazon.de amazon.fr amazon.it amazon.es amazon.co.uk " +
+  "microsoft.com live.com office.com microsoftonline.com bing.com apple.com icloud.com github.com githubusercontent.com " +
+  "wikipedia.org wikimedia.org netflix.com linkedin.com reddit.com cloudflare.com paypal.com spotify.com twitch.tv zoom.us " +
+  "yahoo.com ebay.com tiktok.com vimeo.com dropbox.com slack.com discord.com stackoverflow.com yandex.ru vk.com mail.ru ok.ru " +
+  "baidu.com qq.com taobao.com alipay.com naver.com daum.net line.me rakuten.co.jp").split(" ");
+const within = (host, domain) => host === domain || host.endsWith(`.${domain}`);
+
+// Services that large parts of the web depend on. A regional list may block third-party
+// requests to them from its own sites, but never the service's own traffic.
+const CRITICAL = ["google.com", "youtube.com", "googlevideo.com", "ytimg.com", "gstatic.com", "googleapis.com",
+  "googleusercontent.com", "ggpht.com", "google.gr", "facebook.com", "fbcdn.net", "instagram.com", "whatsapp.com",
+  "twitter.com", "x.com", "twimg.com", "microsoft.com", "live.com", "office.com", "office365.com", "bing.com", "msn.com",
+  "microsoftonline.com", "apple.com", "icloud.com", "amazon.com", "amazonaws.com", "cloudfront.net", "cloudflare.com",
+  "github.com", "githubusercontent.com", "wikipedia.org", "wikimedia.org", "netflix.com", "linkedin.com", "reddit.com",
+  "twitch.tv", "yahoo.com", "paypal.com", "zoom.us", "spotify.com", "tiktok.com", "vimeo.com", "dropbox.com",
+  "discord.com", "slack.com", "stripe.com", "recaptcha.net", "jsdelivr.net", "cdnjs.com", "unpkg.com", "akamaihd.net"];
+const related = (a, b) => a === b || a.endsWith(`.${b}`) || b.endsWith(`.${a}`);
+const isCritical = host => CRITICAL.some(domain => host === domain || host.endsWith(`.${domain}`));
+const hostOf = rule => {
+  const c = rule.condition;
+  return (c.requestDomains?.[0] || c.urlFilter?.match(/^\|\|([^\/^*|?]+)/)?.[1] || "").toLowerCase();
+};
+
+// Regional rules are accepted only when they cannot affect a site they were not written for.
+export function safeRegional(rule) {
+  const c = rule.condition;
+  if (rule.action.type !== "block") return Boolean(c.initiatorDomains);
+  const host = hostOf(rule);
+  if (!c.initiatorDomains && !(c.requestDomains || c.urlFilter?.startsWith("||"))) return false;
+  if (host && (isCritical(host) || POPULAR.some(domain => within(host, domain)))) {
+    // On a platform's own domain a regional list may only block it as a third party on a named site.
+    if (!c.initiatorDomains) return false;
+    if (c.initiatorDomains.some(site => related(host, site))) return false;
+  }
+  return true;
+}
+
+// Regional lists are written for their own sites, so only take what cannot affect the rest of the web.
+export function scoped(text) {
+  return text.split(/\r?\n/).filter(line => {
+    const rule = parse(line, 1);
+    return rule ? safeRegional(rule) : false;
+  }).join("\n");
+}
+
+// Existing rules are kept unchanged. Only site-specific hiding rules are added,
+// so pages on other sites get no extra work and no new risk of breakage.
+export function cosmetics(existing, texts) {
+  const seen = new Set(), result = [];
+  const add = (domains, selector, exception) => {
+    const key = `${domains}|${selector}|${exception}`;
+    if (!seen.has(key)) { seen.add(key); result.push({ domains, selector, exception }); }
+  };
+  for (const rule of existing) add(rule.domains, rule.selector, rule.exception);
+  for (const text of texts) {
+    for (const line of text.split(/\r?\n/)) {
+      const match = line.trim().match(/^([^\s#\/|]*)(#@#|##)(.+)$/);
+      if (!match) continue;
+      const [, sites, separator, selector] = match;
+      if (PROCEDURAL.test(selector) || selector.length > 1000) continue;
+      const list = sites.split(",").filter(Boolean);
+      if (list.some(site => site.startsWith("~"))) continue;
+      const domains = list.filter(site => DOMAIN.test(site));
+      if (domains.length) add(domains, selector, separator === "#@#");
+    }
+  }
+  add([], 'a[rel~="sponsored"]:has(img)', false);
+  return result;
+}
+
+export async function write(sources, regionalTexts, existingCosmetic) {
+  const base = build(sources.concat({ text: EXTRA }));
+  const known = new Set(base.map(({ id, ...rule }) => JSON.stringify(rule)));
+  const added = build(regionalTexts.map(text => ({ text: scoped(text) })))
+    .filter(({ id, ...rule }) => !known.has(JSON.stringify(rule)));
+  // Base rules come first, so regional ones can never push them out.
+  const rules = base.concat(added).map((rule, i) => ({ ...rule, id: i + 1 }));
+  const hiding = cosmetics(existingCosmetic, sources.map(source => source.text).concat(regionalTexts));
+  await fs.writeFile("cosmetic-v2.json", JSON.stringify(hiding));
+  console.log(`hiding rules: ${existingCosmetic.length} before, ${hiding.length} now; base network ${base.length}`);
   if (rules.length < 5000) throw new Error(`Only ${rules.length} rules, refusing to publish`);
   await fs.writeFile("rules-v2.json", JSON.stringify(rules.slice(0, 29900)));
   await fs.writeFile("rules-v2-extra.json", JSON.stringify(rules.slice(29900, 59800)));
@@ -106,5 +225,5 @@ if (process.argv[1]?.endsWith("build-rules-v2.mjs") && !process.env.NO_MAIN) {
   const sources = [{ text: await fs.readFile("priority-hosts.txt", "utf8"), rank: 3, popups: true },
     { text: await download(POPUPS), popups: true }, { text: await download(HOSTS) }];
   for (const url of EASY) sources.push({ text: await download(url) });
-  await write(sources);
+  await write(sources, await regional(), JSON.parse(await fs.readFile("cosmetic-rules.json", "utf8")));
 }
