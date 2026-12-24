@@ -95979,6 +95979,20 @@
   },
   {
     "domains": [
+      "cxtvlive.com"
+    ],
+    "selector": ".cxa",
+    "exception": false
+  },
+  {
+    "domains": [
+      "cxtvlive.com"
+    ],
+    "selector": ".cxa-old",
+    "exception": false
+  },
+  {
+    "domains": [
       "marketwatch.com"
     ],
     "selector": ".cxense-loading",
@@ -99331,6 +99345,13 @@
       "waterworld.com"
     ],
     "selector": ".gam-slot-builder",
+    "exception": false
+  },
+  {
+    "domains": [
+      "amasian.tv"
+    ],
+    "selector": ".gam-slot-placeholder",
     "exception": false
   },
   {
@@ -111247,6 +111268,13 @@
   },
   {
     "domains": [
+      "weebcentral.com"
+    ],
+    "selector": ".relative:has(> a[rel~=\"sponsored\"])",
+    "exception": false
+  },
+  {
+    "domains": [
       "miragenews.com"
     ],
     "selector": ".rem-i-s",
@@ -116474,6 +116502,13 @@
   },
   {
     "domains": [
+      "pcbshopper.com"
+    ],
+    "selector": ".textwidget > div[style]:has(> a[rel=\"sponsored\"])",
+    "exception": false
+  },
+  {
+    "domains": [
       "tftcentral.co.uk"
     ],
     "selector": ".tftce-adlabel",
@@ -118660,6 +118695,13 @@
       "taskcoach.org"
     ],
     "selector": ".well",
+    "exception": false
+  },
+  {
+    "domains": [
+      "pcbshopper.com"
+    ],
+    "selector": ".well > aside.enhanced-text-widget:has(> div > a[rel=\"sponsored\"])",
     "exception": false
   },
   {
@@ -130397,6 +130439,13 @@
       "theblock.co"
     ],
     "selector": ".text-center:has-text(Advertisement)",
+    "exception": false
+  },
+  {
+    "domains": [
+      "thecanadianpressnews.ca"
+    ],
+    "selector": ".tnt-content-width-container.emphasis-h3:has-text(Sponsored Content)",
     "exception": false
   },
   {
@@ -147509,6 +147558,13 @@
   },
   {
     "domains": [
+      "fapfolder.club"
+    ],
+    "selector": ".global-promo-banner",
+    "exception": false
+  },
+  {
+    "domains": [
       "leakgallery.com"
     ],
     "selector": ".golove-header",
@@ -152836,6 +152892,13 @@
   },
   {
     "domains": [
+      "fapfolder.club"
+    ],
+    "selector": "a[href^=\"https://adsbrothermonnk.lat/\"]",
+    "exception": false
+  },
+  {
+    "domains": [
       "wankoz.com"
     ],
     "selector": "a[href^=\"https://as.fontheader.com/\"]",
@@ -153047,6 +153110,13 @@
   },
   {
     "domains": [
+      "fapfolder.club"
+    ],
+    "selector": "a[href^=\"https://undress.cc/\"]",
+    "exception": false
+  },
+  {
+    "domains": [
       "forums.socialmediagirls.com"
     ],
     "selector": "a[href^=\"https://viralporn.com/\"][href*=\"?utm_\"]",
@@ -153101,6 +153171,13 @@
       "tporn.xxx"
     ],
     "selector": "a[href^=\"https://www.juicyads.in/\"]",
+    "exception": false
+  },
+  {
+    "domains": [
+      "fapfolder.club"
+    ],
+    "selector": "a[href^=\"https://www.kc4xmp9o.com/\"]",
     "exception": false
   },
   {
@@ -155336,148 +155413,6 @@
       "cbssports.com"
     ],
     "selector": "+js(rmnt, script, loadAdmiralScript)",
-    "exception": false
-  },
-  {
-    "domains": [
-      "cbssports.com",
-      "gbatemp.net",
-      "news.com.au",
-      "pcworld.com",
-      "usatoday.com"
-    ],
-    "selector": "+js(set, admiral, noopFunc)",
-    "exception": false
-  },
-  {
-    "domains": [
-      "usatoday.com"
-    ],
-    "selector": "+js(set, gnt.x.adm, '')",
-    "exception": false
-  },
-  {
-    "domains": [
-      "foxnews.com"
-    ],
-    "selector": "+js(set-constant, admrlWpJsonP, emptyObj)",
-    "exception": false
-  },
-  {
-    "domains": [
-      "foxbusiness.com",
-      "foxnews.com"
-    ],
-    "selector": "+js(set-cookie-reload, admbenefits, 1)",
-    "exception": false
-  },
-  {
-    "domains": [
-      "foxbusiness.com",
-      "foxnews.com"
-    ],
-    "selector": "+js(prevent-innerHTML, *, /-logo\\.svg/i)",
-    "exception": false
-  },
-  {
-    "domains": [
-      "foxbusiness.com",
-      "foxnews.com"
-    ],
-    "selector": "+js(ra, class, div[style*=visibility], stay)",
-    "exception": false
-  },
-  {
-    "domains": [
-      "foxbusiness.com",
-      "foxnews.com"
-    ],
-    "selector": "+js(ra, style, body[style*=overflow], stay)",
-    "exception": false
-  },
-  {
-    "domains": [
-      "foxbusiness.com",
-      "foxnews.com"
-    ],
-    "selector": "+js(ra, style, html[style*=overflow], stay)",
-    "exception": false
-  },
-  {
-    "domains": [
-      "53.com",
-      "adp.com",
-      "ameriprise.com",
-      "ap.com",
-      "bankofscotland.co.uk",
-      "bendigobank.com.au",
-      "betfair.com",
-      "betfair.com.au",
-      "betfair.es",
-      "bmo.com",
-      "canadiantire.ca",
-      "chase.com",
-      "cibc.com",
-      "citi.com",
-      "citibankonline.com",
-      "coastcapitalsavings.com",
-      "connectonebank.com",
-      "directpay.irs.gov",
-      "discover.com",
-      "ebay-kleinanzeigen.de",
-      "ebay.*",
-      "eftps.gov",
-      "fidelity.com",
-      "fisglobal.com",
-      "healthsafe-id.com",
-      "homedepot.com",
-      "ibanking-services.com",
-      "ingbank.pl",
-      "intuit.com",
-      "kueez.com",
-      "life360.com",
-      "mbna.ca",
-      "my100bank.com",
-      "navyfederal.org",
-      "onehealthcareid.com",
-      "optumbank.com",
-      "paddypower.com",
-      "quicken.com",
-      "royalbank.com",
-      "samsclub.com",
-      "sbisec.co.jp",
-      "sciencedirect.com",
-      "simplii.com",
-      "skyid.sky.com",
-      "sofi.com",
-      "spectrum.net",
-      "sportchek.ca",
-      "t-mobile.com",
-      "td.com",
-      "tdbank.com",
-      "tdcommercialbanking.com",
-      "tescobank.com",
-      "tiaa.org",
-      "tiaabank.com",
-      "tsb.co.uk",
-      "vedacheck.com",
-      "walmart.com"
-    ],
-    "selector": "+js(aopw, tmx_profiling_started)",
-    "exception": false
-  },
-  {
-    "domains": [
-      "anikore.jp"
-    ],
-    "selector": "html[class^=\"loading\"]:style(visibility: visible !important;)",
-    "exception": false
-  },
-  {
-    "domains": [
-      "fedex.com"
-    ],
-    "selector": "+js(set-local-storage-item, fdx_enable_new_detail_page, true)",
     "exception": false
   }
 ]
