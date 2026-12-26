@@ -25956,11 +25956,6 @@
   },
   {
     "domains": [],
-    "selector": ".ad-on",
-    "exception": false
-  },
-  {
-    "domains": [],
     "selector": ".ad-on-top",
     "exception": false
   },
@@ -75781,6 +75776,13 @@
   },
   {
     "domains": [
+      "gamesdb.launchbox-app.com"
+    ],
+    "selector": "#gamesdb-game-overview",
+    "exception": false
+  },
+  {
+    "domains": [
       "birdsandblooms.com",
       "familyhandyman.com",
       "rd.com",
@@ -77504,6 +77506,13 @@
       "bmj.com"
     ],
     "selector": "#mdgxWidgetiFrame",
+    "exception": false
+  },
+  {
+    "domains": [
+      "mydramalist.com"
+    ],
+    "selector": "#mdl-game-widget",
     "exception": false
   },
   {
@@ -80659,13 +80668,6 @@
   },
   {
     "domains": [
-      "cnx-software.com"
-    ],
-    "selector": "#text-10",
-    "exception": false
-  },
-  {
-    "domains": [
       "worldtribune.com"
     ],
     "selector": "#text-101",
@@ -80794,7 +80796,6 @@
   },
   {
     "domains": [
-      "cnx-software.com",
       "cryptoreporter.info",
       "net-load.com"
     ],
@@ -80803,7 +80804,6 @@
   },
   {
     "domains": [
-      "cnx-software.com",
       "cryptoreporter.info"
     ],
     "selector": "#text-27",
@@ -82639,13 +82639,6 @@
       "dashfight.com"
     ],
     "selector": ".BannerPlayware_block__up1Ra",
-    "exception": false
-  },
-  {
-    "domains": [
-      "coffeeordie.com"
-    ],
-    "selector": ".BannerPromo-desktop",
     "exception": false
   },
   {
@@ -85108,6 +85101,7 @@
   {
     "domains": [
       "12news.com",
+      "2ip.io",
       "8gwifi.org",
       "9news.com",
       "9to5google.com",
@@ -93368,6 +93362,13 @@
   },
   {
     "domains": [
+      "coffeeordie.com"
+    ],
+    "selector": ".builder-block > picture",
+    "exception": false
+  },
+  {
+    "domains": [
       "bulinews.com"
     ],
     "selector": ".bulinews-ad",
@@ -99150,7 +99151,6 @@
       "chargedevs.com",
       "chicagodefender.com",
       "chimpreports.com",
-      "cnx-software.com",
       "coinweek.com",
       "collive.com",
       "coralspringstalk.com",
@@ -100129,13 +100129,6 @@
   },
   {
     "domains": [
-      "cnx-software.com"
-    ],
-    "selector": ".gsonoff",
-    "exception": false
-  },
-  {
-    "domains": [
       "gulftoday.ae"
     ],
     "selector": ".gt-ad-center",
@@ -100968,7 +100961,6 @@
   },
   {
     "domains": [
-      "cnx-software.com",
       "newtimes.co.rw",
       "sammobile.com"
     ],
@@ -103148,13 +103140,6 @@
       "ticketmaster"
     ],
     "selector": ".kOwduY",
-    "exception": false
-  },
-  {
-    "domains": [
-      "easypet.com"
-    ],
-    "selector": ".kadence-conversion-inner",
     "exception": false
   },
   {
@@ -107321,6 +107306,13 @@
   },
   {
     "domains": [
+      "gamesdb.launchbox-app.com"
+    ],
+    "selector": ".nitro-ad-placement",
+    "exception": false
+  },
+  {
+    "domains": [
       "canadiantire.ca"
     ],
     "selector": ".nl-product__content[id^=\"ad\"]",
@@ -107586,7 +107578,8 @@
   {
     "domains": [
       "english.nv.ua",
-      "kyivindependent.com"
+      "kyivindependent.com",
+      "mezha.ua"
     ],
     "selector": ".nts-ad",
     "exception": false
@@ -112601,6 +112594,13 @@
       "wbur.org"
     ],
     "selector": ".section--takeover",
+    "exception": false
+  },
+  {
+    "domains": [
+      "mybrowseraddon.com"
+    ],
+    "selector": ".section-a",
     "exception": false
   },
   {
@@ -119164,6 +119164,7 @@
       "friendsjournal.org",
       "glitched.online",
       "globalgovernancenews.com",
+      "greekreporter.com",
       "intouchweekly.com",
       "jharkhandmirror.net",
       "kashmirreader.com",
@@ -119904,6 +119905,13 @@
   },
   {
     "domains": [
+      "mydramalist.com"
+    ],
+    "selector": ".xrqz_right_2652",
+    "exception": false
+  },
+  {
+    "domains": [
       "naturalblaze.com"
     ],
     "selector": ".xtfaoba0u1",
@@ -120093,6 +120101,13 @@
       "giphy.com"
     ],
     "selector": ".z-stickyAd",
+    "exception": false
+  },
+  {
+    "domains": [
+      "interestingengineering.com"
+    ],
+    "selector": ".z7MLOa_adContainer",
     "exception": false
   },
   {
@@ -122600,13 +122615,6 @@
   },
   {
     "domains": [
-      "cnx-software.com"
-    ],
-    "selector": "[href*=\"banner\"]",
-    "exception": false
-  },
-  {
-    "domains": [
       "9jaflaver.com",
       "alaskapublic.org",
       "allkeyshop.com",
@@ -122617,7 +122625,6 @@
       "biblestudytools.com",
       "bitcoinworld.co.in",
       "christianity.com",
-      "cnx-software.com",
       "coingolive.com",
       "csstats.gg",
       "digitallydownloaded.net",
@@ -122679,20 +122686,6 @@
       "businessaccountingbasics.co.uk"
     ],
     "selector": "[href*=\"partnerlinks.io/\"] > img",
-    "exception": false
-  },
-  {
-    "domains": [
-      "cnx-software.com"
-    ],
-    "selector": "[href*=\"url2.cnx-software.com/\"]",
-    "exception": false
-  },
-  {
-    "domains": [
-      "cnx-software.com"
-    ],
-    "selector": "[href*=\"url3.cnx-software.com/\"]",
     "exception": false
   },
   {
@@ -122973,13 +122966,6 @@
       "jagoroniya.com"
     ],
     "selector": "[href=\"https://www.virtuanic.com/\"]",
-    "exception": false
-  },
-  {
-    "domains": [
-      "cnx-software.com"
-    ],
-    "selector": "[href=\"https://www.youyeetoo.com/\"]",
     "exception": false
   },
   {
@@ -123480,7 +123466,7 @@
     "domains": [
       "cnx-software.com"
     ],
-    "selector": "[href^=\"https://url4.cnx-software.com/\"]",
+    "selector": "[href^=\"https://url5.cnx-software.com/\"]",
     "exception": false
   },
   {
@@ -123524,13 +123510,6 @@
       "thespoken.cc"
     ],
     "selector": "[href^=\"https://www.amazon.com/\"]",
-    "exception": false
-  },
-  {
-    "domains": [
-      "cnx-software.com"
-    ],
-    "selector": "[href^=\"https://www.armdesigner.com/\"]",
     "exception": false
   },
   {
@@ -123602,13 +123581,6 @@
       "defenseworld.net"
     ],
     "selector": "[href^=\"https://www.marketbeat.com/scripts/redirect.aspx\"]",
-    "exception": false
-  },
-  {
-    "domains": [
-      "cnx-software.com"
-    ],
-    "selector": "[href^=\"https://www.mekotronics.com/\"]",
     "exception": false
   },
   {
@@ -124229,6 +124201,13 @@
   },
   {
     "domains": [
+      "2ip.io"
+    ],
+    "selector": "[src^=\"https://static.2ip.io/banners/\"]",
+    "exception": false
+  },
+  {
+    "domains": [
       "exportfromnigeria.info"
     ],
     "selector": "[src^=\"https://storage.proboards.com/\"]",
@@ -124555,13 +124534,6 @@
       "thespoken.cc"
     ],
     "selector": "[style=\"margin-bottom: 25px;\"]",
-    "exception": false
-  },
-  {
-    "domains": [
-      "builtbybit.com"
-    ],
-    "selector": "[style=\"margin-top: 20px; display: flex; justify-content: center;\"]",
     "exception": false
   },
   {
@@ -125021,6 +124993,14 @@
       "eztv.yt"
     ],
     "selector": "a > img[alt=\"Anonymous Download\"]",
+    "exception": false
+  },
+  {
+    "domains": [
+      "freenote.biz",
+      "pornpassword.xyz"
+    ],
+    "selector": "a > img[src^=\"https://i.postimg.cc/\"]",
     "exception": false
   },
   {
@@ -125928,13 +125908,6 @@
   },
   {
     "domains": [
-      "cnx-software.com"
-    ],
-    "selector": "a[href^=\"https://rock.sh/\"]",
-    "exception": false
-  },
-  {
-    "domains": [
       "emalm.com",
       "linkdecode.com",
       "up-4ever.net"
@@ -126579,37 +126552,9 @@
   },
   {
     "domains": [
-      "dustinabbott.net"
-    ],
-    "selector": "center > a > img",
-    "exception": false
-  },
-  {
-    "domains": [
       "sailingmagazine.net"
     ],
     "selector": "center > font",
-    "exception": false
-  },
-  {
-    "domains": [
-      "greekreporter.com"
-    ],
-    "selector": "center > p > [href]",
-    "exception": false
-  },
-  {
-    "domains": [
-      "pricehistoryapp.com"
-    ],
-    "selector": "center[class^=\"min-h-\"]",
-    "exception": false
-  },
-  {
-    "domains": [
-      "builtbybit.com"
-    ],
-    "selector": "center[style=\"margin-top: 20px\"]",
     "exception": false
   },
   {
@@ -126635,30 +126580,9 @@
   },
   {
     "domains": [
-      "weatherbug.com"
-    ],
-    "selector": "display-ad-widget",
-    "exception": false
-  },
-  {
-    "domains": [
-      "wings.io"
-    ],
-    "selector": "div > [href=\"https://mechazilla.io\"]",
-    "exception": false
-  },
-  {
-    "domains": [
       "readonepiece.com"
     ],
     "selector": "div > b",
-    "exception": false
-  },
-  {
-    "domains": [
-      "coffeeordie.com"
-    ],
-    "selector": "div.HtmlModule > [href]",
     "exception": false
   },
   {
@@ -126673,13 +126597,6 @@
       "gearspace.com"
     ],
     "selector": "div.deal__unit",
-    "exception": false
-  },
-  {
-    "domains": [
-      "easypet.com"
-    ],
-    "selector": "div.kt-inside-inner-col > div.wp-block-kadence-rowlayout",
     "exception": false
   },
   {
@@ -129601,6 +129518,13 @@
   },
   {
     "domains": [
+      "gamesdb.launchbox-app.com"
+    ],
+    "selector": ".text-dark-200.text-center:has-text(Advert)",
+    "exception": false
+  },
+  {
+    "domains": [
       "law.com",
       "topcultured.com"
     ],
@@ -129795,13 +129719,6 @@
       "pasty.info"
     ],
     "selector": "img[aria-label=\"Ebay partner network affiliate Link\"]",
-    "exception": false
-  },
-  {
-    "domains": [
-      "inkbotdesign.com"
-    ],
-    "selector": "img[decoding=\"async\"]",
     "exception": false
   },
   {
@@ -130004,6 +129921,20 @@
       "unmineablesbest.com"
     ],
     "selector": "ins[style^=\"display:inline-block;width:300px;height:250px;\"]",
+    "exception": false
+  },
+  {
+    "domains": [
+      "interestingengineering.com"
+    ],
+    "selector": ".t-mb-2.t-text-center:has-text(ADVERT)",
+    "exception": false
+  },
+  {
+    "domains": [
+      "interestingengineering.com"
+    ],
+    "selector": ".t-pt-3.t-gap-2.t-items-center:has-text(Advert)",
     "exception": false
   },
   {
@@ -132982,13 +132913,6 @@
   },
   {
     "domains": [
-      "builtbybit.com"
-    ],
-    "selector": ".resourceSidebar-belowContent > div > .block:has(.block-container a[href=\"https://tebex.io/\"])",
-    "exception": false
-  },
-  {
-    "domains": [
       "metager.org"
     ],
     "selector": ".result:has(a[href^=\"https://metager.org\"][href*=\"/partner/r?\"])",
@@ -133359,13 +133283,6 @@
       "evreporter.com"
     ],
     "selector": ".widget_media_image:not(:has(a[href^=\"https://evreporter.com/\"]))",
-    "exception": false
-  },
-  {
-    "domains": [
-      "cnx-software.com"
-    ],
-    "selector": ".widget_text.widget:has([href*=\"?utm\"])",
     "exception": false
   },
   {
@@ -144820,7 +144737,7 @@
   {
     "domains": [
       "7mmtv.sx",
-      "7tv047.com"
+      "7tv066.com"
     ],
     "selector": ".a-d-block",
     "exception": false
@@ -149811,7 +149728,7 @@
   {
     "domains": [
       "7mmtv.sx",
-      "7tv047.com"
+      "7tv066.com"
     ],
     "selector": ".set_height_250",
     "exception": false
@@ -152137,6 +152054,14 @@
   },
   {
     "domains": [
+      "7mmtv.sx",
+      "7tv066.com"
+    ],
+    "selector": "[href=\"https://19sex.live/\"]",
+    "exception": false
+  },
+  {
+    "domains": [
       "nhentai.website"
     ],
     "selector": "[href=\"https://animemafia.to\"]",
@@ -152295,6 +152220,14 @@
       "yaoimangaonline.com"
     ],
     "selector": "[href^=\"https://l.erodatalabs.com/s/\"] > img",
+    "exception": false
+  },
+  {
+    "domains": [
+      "7mmtv.sx",
+      "7tv066.com"
+    ],
+    "selector": "[href^=\"https://lovescape.com/\"]",
     "exception": false
   },
   {
@@ -155213,6 +155146,281 @@
       "weartv.com"
     ],
     "selector": "+js(aost, admiral, .js?)",
+    "exception": false
+  },
+  {
+    "domains": [
+      "10tv.com",
+      "11alive.com",
+      "12news.com",
+      "13newsnow.com",
+      "5newsonline.com",
+      "9news.com",
+      "abc10.com",
+      "abc15.com",
+      "ajc.com",
+      "al.com",
+      "artforum.com",
+      "artnews.com",
+      "attackofthefanboy.com",
+      "beavertonvalleytimes.com",
+      "cbs8.com",
+      "cbsnews.com",
+      "destructoid.com",
+      "firstcoastnews.com",
+      "fox2now.com",
+      "fox61.com",
+      "gamepur.com",
+      "gamerjournalist.com",
+      "gameskinny.com",
+      "indiewire.com",
+      "kare11.com",
+      "kens5.com",
+      "kgw.com",
+      "khou.com",
+      "king5.com",
+      "ksdk.com",
+      "kvue.com",
+      "lehighvalleylive.com",
+      "lehighvalleylivecom",
+      "lgbtqnation.com",
+      "macwelt.de",
+      "masslive.com",
+      "mlive.com",
+      "news8000.com",
+      "newscentermaine.com",
+      "pcwelt.de",
+      "pennlive.com",
+      "portlandtribune.com",
+      "primagames.com",
+      "progameguides.com",
+      "queerty.com",
+      "robbreport.com",
+      "rollingstone.com",
+      "siliconera.com",
+      "silive.com",
+      "sporcle.com",
+      "techcrunch.com",
+      "thebeenews.com",
+      "themarysue.com",
+      "theoutlookonline.com",
+      "timesofindia.indiatimes.com",
+      "touchtapplay.com",
+      "tweaktown.com",
+      "variety.com",
+      "vibe.com",
+      "wbir.com",
+      "wcnc.com",
+      "wegotthiscovered.com",
+      "wfaa.com",
+      "wfmynews2.com",
+      "wgrz.com",
+      "whas11.com",
+      "winnipegfreepress.com",
+      "wiz.io",
+      "wkyc.com",
+      "wltx.com",
+      "wnep.com",
+      "wqad.com",
+      "wsvn.com",
+      "wthr.com",
+      "wtol.com",
+      "wtsp.com",
+      "wusa9.com",
+      "wwd.com",
+      "wwltv.com",
+      "wzzm13.com"
+    ],
+    "selector": "+js(aost, decodeURI, /(?=^(?!.*\\.js))/)",
+    "exception": false
+  },
+  {
+    "domains": [
+      "mensjournal.com"
+    ],
+    "selector": "+js(json-edit, ..props.children.*[?.key==\"admiral-script\"])",
+    "exception": false
+  },
+  {
+    "domains": [
+      "foxbusiness.com",
+      "foxnews.com"
+    ],
+    "selector": "+js(nostif, \\,G=null)\\,clearTimeout(K)\\,!)",
+    "exception": false
+  },
+  {
+    "domains": [
+      "247sports.com",
+      "cbssports.com",
+      "indiewire.com",
+      "nypost.com",
+      "pagesix.com",
+      "pennlive.com"
+    ],
+    "selector": "+js(rmnt, script, '\"data-adm-url\"')",
+    "exception": false
+  },
+  {
+    "domains": [
+      "abc17news.com",
+      "al.com",
+      "artforum.com",
+      "artnews.com",
+      "awkward.com",
+      "awkwardmom.com",
+      "bailiwickexpress.com",
+      "barnsleychronicle.com",
+      "becomingpeculiar.com",
+      "bethcakes.com",
+      "blogher.com",
+      "bluegraygal.com",
+      "briefeguru.de",
+      "carmagazine.co.uk",
+      "cattime.com",
+      "cbr.com",
+      "chaptercheats.com",
+      "collider.com",
+      "comingsoon.net",
+      "commercialobserver.com",
+      "competentedigitale.ro",
+      "crafty.house",
+      "dailyvoice.com",
+      "decider.com",
+      "didyouknowfacts.com",
+      "dogtime.com",
+      "dualshockers.com",
+      "dustyoldthing.com",
+      "faithhub.net",
+      "femestella.com",
+      "footwearnews.com",
+      "freeconvert.com",
+      "frogsandsnailsandpuppydogtail.com",
+      "fsm-media.com",
+      "funtasticlife.com",
+      "fwmadebycarli.com",
+      "gamerant.com",
+      "gfinityesports.com",
+      "givemesport.com",
+      "gulflive.com",
+      "helloflo.com",
+      "homeglowdesign.com",
+      "honeygirlsworld.com",
+      "hotcars.com",
+      "howtogeek.com",
+      "insider-gaming.com",
+      "insurancejournal.com",
+      "jasminemaria.com",
+      "kion546.com",
+      "lehighvalleylive.com",
+      "lettyskitchen.com",
+      "lifeinleggings.com",
+      "liveandletsfly.com",
+      "lizzieinlace.com",
+      "localnews8.com",
+      "lonestarlive.com",
+      "madeeveryday.com",
+      "maidenhead-advertiser.co.uk",
+      "makeuseof.com",
+      "mardomreport.net",
+      "melangery.com",
+      "milestomemories.com",
+      "mlive.com",
+      "modernmom.com",
+      "momtastic.com",
+      "mostlymorgan.com",
+      "motherwellmag.com",
+      "movieweb.com",
+      "muddybootsanddiamonds.com",
+      "musicfeeds.com.au",
+      "nationalreview.com",
+      "nordot.app",
+      "nothingbutnewcastle.com",
+      "nsjonline.com",
+      "oakvillenews.org",
+      "observer.com",
+      "pagesix.com",
+      "pennlive.com",
+      "pinkonthecheek.com",
+      "predic.ro",
+      "puckermom.com",
+      "qtoptens.com",
+      "realgm.com",
+      "robbreport.com",
+      "royalmailchat.co.uk",
+      "samchui.com",
+      "sandrarose.com",
+      "screenrant.com",
+      "sheknows.com",
+      "sherdog.com",
+      "sidereel.com",
+      "simpleflying.com",
+      "sloughexpress.co.uk",
+      "spacenews.com",
+      "sportsgamblingpodcast.com",
+      "spotofteadesigns.com",
+      "ssnewstelegram.com",
+      "stacysrandomthoughts.com",
+      "superherohype.com",
+      "tablelifeblog.com",
+      "thebeautysection.com",
+      "thecelticblog.com",
+      "thecurvyfashionista.com",
+      "thefashionspot.com",
+      "thegamer.com",
+      "thenerdyme.com",
+      "thenonconsumeradvocate.com",
+      "thethings.com",
+      "timesnews.net",
+      "topspeed.com",
+      "toyotaklub.org.pl",
+      "travelingformiles.com",
+      "tvline.com"
+    ],
+    "selector": "+js(rmnt, script, '\"v4ac1eiZr0\"')",
+    "exception": false
+  },
+  {
+    "domains": [
+      "baeldung.com",
+      "cheatsheet.com",
+      "pcwelt.de",
+      "pwinsider.com",
+      "tasteofhome.com"
+    ],
+    "selector": "+js(rmnt, script, admiral)",
+    "exception": false
+  },
+  {
+    "domains": [
+      "cbssports.com"
+    ],
+    "selector": "+js(rmnt, script, loadAdmiralScript)",
+    "exception": false
+  },
+  {
+    "domains": [
+      "cbssports.com",
+      "gbatemp.net",
+      "news.com.au",
+      "pcworld.com",
+      "usatoday.com"
+    ],
+    "selector": "+js(set, admiral, noopFunc)",
+    "exception": false
+  },
+  {
+    "domains": [
+      "usatoday.com"
+    ],
+    "selector": "+js(set, gnt.x.adm, '')",
+    "exception": false
+  },
+  {
+    "domains": [
+      "foxnews.com"
+    ],
+    "selector": "+js(set-constant, admrlWpJsonP, emptyObj)",
     "exception": false
   }
 ]
