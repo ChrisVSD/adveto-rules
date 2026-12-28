@@ -89714,6 +89714,13 @@
   },
   {
     "domains": [
+      "pewpewtactical.com"
+    ],
+    "selector": ".armanet-ad-unit",
+    "exception": false
+  },
+  {
+    "domains": [
       "thehindu.com"
     ],
     "selector": ".artShrEnd",
@@ -105647,6 +105654,20 @@
   },
   {
     "domains": [
+      "pewpewtactical.com"
+    ],
+    "selector": ".midpost-ad__1",
+    "exception": false
+  },
+  {
+    "domains": [
+      "pewpewtactical.com"
+    ],
+    "selector": ".midpost-ad__2",
+    "exception": false
+  },
+  {
+    "domains": [
       "golfdigest.com"
     ],
     "selector": ".midslot",
@@ -112964,6 +112985,13 @@
       "soaphub.com"
     ],
     "selector": ".sh-sh_postlist_2_home",
+    "exception": false
+  },
+  {
+    "domains": [
+      "pewpewtactical.com"
+    ],
+    "selector": ".shadow-\\[0_0_12px_0_rgba\\(0\\,0\\,0\\,0\\.5\\)\\]:has([data-ga-event=\"affiliate_click\"])",
     "exception": false
   },
   {
@@ -143664,6 +143692,20 @@
   },
   {
     "domains": [
+      "xgroovy.com"
+    ],
+    "selector": "#headMA",
+    "exception": false
+  },
+  {
+    "domains": [
+      "xgroovy.com"
+    ],
+    "selector": "#headMB",
+    "exception": false
+  },
+  {
+    "domains": [
       "nangaspace.com"
     ],
     "selector": "#header",
@@ -155172,136 +155214,6 @@
       "foxnews.com"
     ],
     "selector": "+js(aeld, /load|error/, \\,G=null)\\,clearTimeout(K)\\,!)",
-    "exception": false
-  },
-  {
-    "domains": [
-      "ranker.com"
-    ],
-    "selector": "+js(aost, HTMLElement.prototype.insertBefore, /[A-Z] .+chunks\\/\\d{4}\\./)",
-    "exception": false
-  },
-  {
-    "domains": [
-      "cleveland.com",
-      "fox11online.com",
-      "reuters.com",
-      "weartv.com"
-    ],
-    "selector": "+js(aost, admiral, .js?)",
-    "exception": false
-  },
-  {
-    "domains": [
-      "10tv.com",
-      "11alive.com",
-      "12news.com",
-      "13newsnow.com",
-      "5newsonline.com",
-      "9news.com",
-      "abc10.com",
-      "abc15.com",
-      "ajc.com",
-      "al.com",
-      "artforum.com",
-      "artnews.com",
-      "attackofthefanboy.com",
-      "beavertonvalleytimes.com",
-      "cbs8.com",
-      "cbsnews.com",
-      "destructoid.com",
-      "firstcoastnews.com",
-      "fox2now.com",
-      "fox61.com",
-      "gamepur.com",
-      "gamerjournalist.com",
-      "gameskinny.com",
-      "indiewire.com",
-      "kare11.com",
-      "kens5.com",
-      "kgw.com",
-      "khou.com",
-      "king5.com",
-      "ksdk.com",
-      "kvue.com",
-      "lehighvalleylive.com",
-      "lehighvalleylivecom",
-      "lgbtqnation.com",
-      "macwelt.de",
-      "masslive.com",
-      "mlive.com",
-      "news8000.com",
-      "newscentermaine.com",
-      "pcwelt.de",
-      "pennlive.com",
-      "portlandtribune.com",
-      "primagames.com",
-      "progameguides.com",
-      "queerty.com",
-      "robbreport.com",
-      "rollingstone.com",
-      "siliconera.com",
-      "silive.com",
-      "sporcle.com",
-      "techcrunch.com",
-      "thebeenews.com",
-      "themarysue.com",
-      "theoutlookonline.com",
-      "timesofindia.indiatimes.com",
-      "touchtapplay.com",
-      "tweaktown.com",
-      "variety.com",
-      "vibe.com",
-      "wbir.com",
-      "wcnc.com",
-      "wegotthiscovered.com",
-      "wfaa.com",
-      "wfmynews2.com",
-      "wgrz.com",
-      "whas11.com",
-      "winnipegfreepress.com",
-      "wiz.io",
-      "wkyc.com",
-      "wltx.com",
-      "wnep.com",
-      "wqad.com",
-      "wsvn.com",
-      "wthr.com",
-      "wtol.com",
-      "wtsp.com",
-      "wusa9.com",
-      "wwd.com",
-      "wwltv.com",
-      "wzzm13.com"
-    ],
-    "selector": "+js(aost, decodeURI, /(?=^(?!.*\\.js))/)",
-    "exception": false
-  },
-  {
-    "domains": [
-      "mensjournal.com"
-    ],
-    "selector": "+js(json-edit, ..props.children.*[?.key==\"admiral-script\"])",
-    "exception": false
-  },
-  {
-    "domains": [
-      "foxbusiness.com",
-      "foxnews.com"
-    ],
-    "selector": "+js(nostif, \\,G=null)\\,clearTimeout(K)\\,!)",
-    "exception": false
-  },
-  {
-    "domains": [
-      "247sports.com",
-      "cbssports.com",
-      "indiewire.com",
-      "nypost.com",
-      "pagesix.com",
-      "pennlive.com"
-    ],
-    "selector": "+js(rmnt, script, '\"data-adm-url\"')",
     "exception": false
   }
 ]
