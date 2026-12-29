@@ -80425,6 +80425,13 @@
   },
   {
     "domains": [
+      "zerohedge.com"
+    ],
+    "selector": "#store-promo",
+    "exception": false
+  },
+  {
+    "domains": [
       "rawstory.com"
     ],
     "selector": "#story-top-ad",
@@ -88137,7 +88144,8 @@
       "prohaircut.com",
       "railcolornews.com",
       "titter.com",
-      "zbani.com"
+      "zbani.com",
+      "zerohedge.com"
     ],
     "selector": ".adv",
     "exception": false
@@ -120198,6 +120206,20 @@
   },
   {
     "domains": [
+      "zerohedge.com"
+    ],
+    "selector": ".zh-sticky-leaderboard-bar",
+    "exception": false
+  },
+  {
+    "domains": [
+      "zerohedge.com"
+    ],
+    "selector": ".zh-sticky-top-spacer",
+    "exception": false
+  },
+  {
+    "domains": [
       "pcmag.com"
     ],
     "selector": ".zmgad-full-width",
@@ -145334,6 +145356,13 @@
   },
   {
     "domains": [
+      "fapnado.xxx"
+    ],
+    "selector": ".asgivb-layer",
+    "exception": false
+  },
+  {
+    "domains": [
       "pornid.name",
       "pornid.xxx"
     ],
@@ -146823,7 +146852,8 @@
   },
   {
     "domains": [
-      "faptor.com"
+      "faptor.com",
+      "trashreality.com"
     ],
     "selector": ".dblock",
     "exception": false
@@ -147156,6 +147186,7 @@
   },
   {
     "domains": [
+      "fapnado.com",
       "fapnado.xxx",
       "some.porn",
       "xcafe.com"
@@ -147186,7 +147217,8 @@
   },
   {
     "domains": [
-      "fapnado.xxx"
+      "fapnado.xxx",
+      "trashreality.com"
     ],
     "selector": ".fluid_start_container",
     "exception": false
@@ -147927,7 +147959,9 @@
   },
   {
     "domains": [
-      "fapnado.xxx"
+      "fapnado.com",
+      "fapnado.xxx",
+      "trashreality.com"
     ],
     "selector": ".hqb-topbar",
     "exception": false
@@ -148802,6 +148836,14 @@
   },
   {
     "domains": [
+      "fapnado.com",
+      "fapnado.xxx"
+    ],
+    "selector": ".nav-cams",
+    "exception": false
+  },
+  {
+    "domains": [
       "jable.tv"
     ],
     "selector": ".nav-item > a[target=\"_blank\"]",
@@ -148813,6 +148855,14 @@
       "tnaflix.com"
     ],
     "selector": ".nav-livesex",
+    "exception": false
+  },
+  {
+    "domains": [
+      "fapnado.com",
+      "fapnado.xxx"
+    ],
+    "selector": ".nav-play-sex-games",
     "exception": false
   },
   {
@@ -150591,7 +150641,8 @@
   },
   {
     "domains": [
-      "fapnado.xxx"
+      "fapnado.xxx",
+      "trashreality.com"
     ],
     "selector": ".text_link_holder",
     "exception": false
@@ -151871,6 +151922,13 @@
   },
   {
     "domains": [
+      "trashreality.com"
+    ],
+    "selector": ".zblurb > .table",
+    "exception": false
+  },
+  {
+    "domains": [
       "justthegays.tv"
     ],
     "selector": ".zd-slot",
@@ -152404,6 +152462,13 @@
   },
   {
     "domains": [
+      "fapnado.xxx"
+    ],
+    "selector": "[id^=\"ntv\"]",
+    "exception": false
+  },
+  {
+    "domains": [
       "gamesofdesire.com"
     ],
     "selector": "[id^=\"skin_\"]",
@@ -152517,6 +152582,14 @@
       "hentairider.com"
     ],
     "selector": "[style=\"height: 250px;padding:5px;\"]",
+    "exception": false
+  },
+  {
+    "domains": [
+      "fapnado.com",
+      "fapnado.xxx"
+    ],
+    "selector": "[style=\"height: 400px; width: 1240px; margin: 0 auto; text-align: center;\"]",
     "exception": false
   },
   {
@@ -154156,6 +154229,13 @@
   },
   {
     "domains": [
+      "fapnado.com"
+    ],
+    "selector": ".col:has(> .thumb > [target=\"_blank\"][rel])",
+    "exception": false
+  },
+  {
+    "domains": [
       "pimpbunny.com"
     ],
     "selector": ".col:has([rel*=\"sponsored\"])",
@@ -154379,6 +154459,15 @@
       "rule34.us"
     ],
     "selector": ":has(> [target=\"_blank\"][rel=\"nofollow\"])",
+    "exception": false
+  },
+  {
+    "domains": [
+      "fapnado.com",
+      "fapnado.xxx",
+      "trashreality.com"
+    ],
+    "selector": "[class=\"item\"]:has(> [target=\"_blank\"][rel])",
     "exception": false
   },
   {
@@ -154943,277 +155032,6 @@
       "madewell.com"
     ],
     "selector": "+js(cookie-remover, dns_cookie)",
-    "exception": false
-  },
-  {
-    "domains": [
-      "visible.com"
-    ],
-    "selector": "+js(set-local-storage-item, browser-ids, $remove$)",
-    "exception": false
-  },
-  {
-    "domains": [
-      "usaa.com"
-    ],
-    "selector": "+js(set-cookie, GPC, 1, , reload, 1)",
-    "exception": false
-  },
-  {
-    "domains": [
-      "bolighub.dk"
-    ],
-    "selector": "+js(acs, document.getElementsByTagName, gtm.js)",
-    "exception": false
-  },
-  {
-    "domains": [
-      "birdsandblooms.com",
-      "familyhandyman.com",
-      "foxbusiness.com",
-      "foxnews.com",
-      "krem.com",
-      "nbcsports.com",
-      "oregonlive.com",
-      "rd.com",
-      "tasteofhome.com",
-      "thefashionspot.com",
-      "thehealthy.com",
-      "vancouversun.com",
-      "variety.com",
-      "walterfootball.com"
-    ],
-    "selector": "+js(abort-current-inline-script, setTimeout, succeedscene.com)",
-    "exception": false
-  },
-  {
-    "domains": [
-      "tweaktown.com"
-    ],
-    "selector": "+js(acis, decodeURI, QS02)",
-    "exception": false
-  },
-  {
-    "domains": [
-      "danslescoulisses.com",
-      "kiiitv.com",
-      "nationalpost.com",
-      "news.com.au",
-      "sacbee.com"
-    ],
-    "selector": "+js(acs, decodeURI, /Array\\.isArray.+?\\.unshift|\\|pubads|blocker/)",
-    "exception": false
-  },
-  {
-    "domains": [
-      "iphoneincanada.ca"
-    ],
-    "selector": "+js(acs, document.createElement, __apNoHold)",
-    "exception": false
-  },
-  {
-    "domains": [
-      "247sports.com",
-      "al.com",
-      "arstechnica.com",
-      "bringmethenews.com",
-      "cattime.com",
-      "cbr.com",
-      "cheatsheet.com",
-      "collider.com",
-      "comingsoon.net",
-      "crooksandliars.com",
-      "cwtv.com",
-      "dogtime.com",
-      "esportstales.com",
-      "forums.hfboards.com",
-      "freep.com",
-      "fresnobee.com",
-      "gamerant.com",
-      "gbatemp.net",
-      "golfdigest.com",
-      "grabify.link",
-      "hancinema.net",
-      "hemmings.com",
-      "howtogeek.com",
-      "ijr.com",
-      "informazionefiscale.it",
-      "inquirer.net",
-      "insider-gaming.com",
-      "knowyourmeme.com",
-      "magesypro.pro",
-      "makeuseof.com",
-      "mlive.com",
-      "money.it",
-      "motorbiscuit.com",
-      "movieweb.com",
-      "nationalreview.com",
-      "nbcnews.com",
-      "neopets.com",
-      "nofilmschool.com",
-      "nypost.com",
-      "omg.blog",
-      "order-order.com",
-      "pcwelt.de",
-      "pennlive.com",
-      "playstationlifestyle.net",
-      "pwinsider.com",
-      "savvytime.com",
-      "screenrant.com",
-      "siliconera.com",
-      "simpleflying.com",
-      "sporcle.com",
-      "stealthoptional.com",
-      "techlicious.com",
-      "technicpack.net",
-      "thedraftnetwork.com",
-      "thefashionspot.com",
-      "thegamer.com",
-      "thelayoff.com",
-      "thenerdstash.com",
-      "theprovince.com",
-      "titantv.com",
-      "topspeed.com",
-      "twinfinite.net",
-      "videogamer.com",
-      "webmail.wiki",
-      "wnd.com",
-      "worldpopulationreview.com",
-      "wral.com",
-      "wrestlezone.com",
-      "wrestlinginc.com",
-      "xda-developers.com"
-    ],
-    "selector": "+js(acs, document.createElement, admiral)",
-    "exception": false
-  },
-  {
-    "domains": [
-      "10tv.com",
-      "11alive.com",
-      "12news.com",
-      "12newsnow.com",
-      "13newsnow.com",
-      "13wmaz.com",
-      "5newsonline.com",
-      "9news.com",
-      "abc10.com",
-      "al.com",
-      "aol.com",
-      "apnews.com",
-      "artforum.com",
-      "artnews.com",
-      "bellinghamherald.com",
-      "billboard.com",
-      "birdsandblooms.com",
-      "calgaryherald.com",
-      "calgarysun.com",
-      "cbs19.tv",
-      "cbs8.com",
-      "chattanoogacw.com",
-      "cleveland.com",
-      "crazygames.com",
-      "crooksandliars.com",
-      "cwtv.com",
-      "dpreview.com",
-      "driving.ca",
-      "edmontonjournal.com",
-      "edmontonsun.com",
-      "familyhandyman.com",
-      "financialpost.com",
-      "firstcoastnews.com",
-      "fox43.com",
-      "fox61.com",
-      "futbin.com",
-      "golfdigest.com",
-      "gulflive.com",
-      "indiewire.com",
-      "kare11.com",
-      "kcentv.com",
-      "kens5.com",
-      "kgw.com",
-      "khou.com",
-      "kiiitv.com",
-      "king5.com",
-      "komonews.com",
-      "krem.com",
-      "ktvb.com",
-      "kvue.com",
-      "lehighvalleylive.com",
-      "lfpress.com",
-      "localmemphis.com",
-      "masslive.com",
-      "mlive.com",
-      "motor1.com",
-      "myfoxzone.com",
-      "newscentermaine.com",
-      "newswest9.com",
-      "nydailynews.com",
-      "ottawacitizen.com",
-      "ottawasun.com",
-      "pcworld.com",
-      "pennlive.com",
-      "rd.com",
-      "sherdog.com",
-      "sidereel.com",
-      "silive.com",
-      "sportico.com",
-      "superherohype.com",
-      "syracuse.com",
-      "tasteofhome.com",
-      "techcrunch.com",
-      "thehealthy.com",
-      "thv11.com",
-      "tj.news",
-      "torontosun.com",
-      "twinfinite.net",
-      "vancouversun.com",
-      "variety.com",
-      "vibe.com",
-      "wbir.com",
-      "wcnc.com",
-      "weareiowa.com",
-      "wfaa.com",
-      "wfmynews2.com",
-      "wgrz.com",
-      "whas11.com",
-      "windsorstar.com",
-      "wkyc.com",
-      "wltx.com",
-      "wnep.com",
-      "wowhead.com",
-      "wqad.com",
-      "wthr.com",
-      "wtol.com",
-      "wtsp.com",
-      "wusa9.com",
-      "wwd.com",
-      "wwltv.com",
-      "wzzm13.com"
-    ],
-    "selector": "+js(acs, document.getElementsByTagName, .pubads)",
-    "exception": false
-  },
-  {
-    "domains": [
-      "billboard.com",
-      "deadline.com",
-      "goldderby.com",
-      "hollywoodreporter.com",
-      "nj.com",
-      "robbreport.com",
-      "rollingstone.com",
-      "weather.com"
-    ],
-    "selector": "+js(acs, setTimeout, succeedscene.com)",
-    "exception": false
-  },
-  {
-    "domains": [
-      "foxbusiness.com",
-      "foxnews.com"
-    ],
-    "selector": "+js(aeld, /load|error/, \\,G=null)\\,clearTimeout(K)\\,!)",
     "exception": false
   }
 ]
