@@ -84562,6 +84562,7 @@
       "firstcoastnews.com",
       "flightglobal.com",
       "flowermanga.net",
+      "forth.news",
       "forward.com",
       "fox6now.com",
       "foxbusiness.com",
@@ -86213,6 +86214,13 @@
       "hindustantimes.com"
     ],
     "selector": ".adHeight313",
+    "exception": false
+  },
+  {
+    "domains": [
+      "forth.news"
+    ],
+    "selector": ".adInFeed",
     "exception": false
   },
   {
@@ -132238,6 +132246,13 @@
   },
   {
     "domains": [
+      "controllerstech.com"
+    ],
+    "selector": ".code-block:has(> [id^=\"rotator\"])",
+    "exception": false
+  },
+  {
+    "domains": [
       "templateshub.net"
     ],
     "selector": ".col-lg-4.col-md-6:has(> div.singel-course)",
@@ -135358,6 +135373,14 @@
   },
   {
     "domains": [
+      "twitter.com",
+      "x.com"
+    ],
+    "selector": "li[data-index]:has(a[target=\"_blank\"][rel][href*=\"twclid=\"])",
+    "exception": false
+  },
+  {
+    "domains": [
       "cars.com"
     ],
     "selector": "li[data-phx-id]:has([phx-value-source=\"sponsored_trending_search_card\"])",
@@ -138261,6 +138284,13 @@
   },
   {
     "domains": [
+      "indy100.com"
+    ],
+    "selector": "[data-exs-config]",
+    "exception": false
+  },
+  {
+    "domains": [
       "canucksarmy.com"
     ],
     "selector": "[data-injection=\"stn-video\"]",
@@ -138693,6 +138723,13 @@
   },
   {
     "domains": [
+      "sports.yahoo.com"
+    ],
+    "selector": "#top_center-sports_970-container",
+    "exception": false
+  },
+  {
+    "domains": [
       "yahoo.com"
     ],
     "selector": "#viewer-LDRB",
@@ -138973,6 +139010,13 @@
   },
   {
     "domains": [
+      "tech.yahoo.com"
+    ],
+    "selector": "[aria-label=\"Top Center Ad\"]",
+    "exception": false
+  },
+  {
+    "domains": [
       "yahoo.com"
     ],
     "selector": "[data-content=\"Advertisement\"]",
@@ -139011,6 +139055,13 @@
       "yahoo.com"
     ],
     "selector": "[data-wf-beacons]",
+    "exception": false
+  },
+  {
+    "domains": [
+      "tech.yahoo.com"
+    ],
+    "selector": "[id*=\"mid-center-ad-\"]",
     "exception": false
   },
   {
@@ -140348,7 +140399,21 @@
     "domains": [
       "bing.com"
     ],
+    "selector": ".ad_cvr",
+    "exception": false
+  },
+  {
+    "domains": [
+      "bing.com"
+    ],
     "selector": ".ad_sc",
+    "exception": false
+  },
+  {
+    "domains": [
+      "bing.com"
+    ],
+    "selector": ".ad_scpa",
     "exception": false
   },
   {
@@ -148106,7 +148171,8 @@
     "domains": [
       "peekvids.com",
       "playvids.com",
-      "pornflip.com"
+      "pornflip.com",
+      "pornoeggs.com"
     ],
     "selector": ".invideoBlock",
     "exception": false
@@ -154857,123 +154923,6 @@
       "69games.xxx"
     ],
     "selector": "[class^=\"leaderboard\"]",
-    "exception": false
-  },
-  {
-    "domains": [
-      "gamcore.com"
-    ],
-    "selector": "[href*=\"/ads/\"]",
-    "exception": false
-  },
-  {
-    "domains": [
-      "69games.xxx"
-    ],
-    "selector": "[id*=\"tvadbody\"]",
-    "exception": false
-  },
-  {
-    "domains": [
-      "classic.gamcore.com"
-    ],
-    "selector": "[id]:has(> .warningbox)",
-    "exception": false
-  },
-  {
-    "domains": [
-      "69games.xxx"
-    ],
-    "selector": "[id^=\"center\"] .I:has(> [class=\"\"][href])",
-    "exception": false
-  },
-  {
-    "domains": [
-      "69games.xxx",
-      "porcore.com"
-    ],
-    "selector": "body > [id][style^=\"position: fixed; top: 0px;\"]",
-    "exception": false
-  },
-  {
-    "domains": [
-      "gamcore.com"
-    ],
-    "selector": "li.d-md-block > a[rel]",
-    "exception": false
-  },
-  {
-    "domains": [],
-    "selector": "#cxense-recs-in-article",
-    "exception": false
-  },
-  {
-    "domains": [],
-    "selector": ".embed-responsive-trendmd",
-    "exception": false
-  },
-  {
-    "domains": [
-      "accuweather.com",
-      "acmemarkets.com",
-      "aiskillsnavigator.microsoft.com",
-      "boston.com",
-      "capezio.com",
-      "chime.com",
-      "costco.com",
-      "crunchyroll.com",
-      "deezer.com",
-      "delta.com",
-      "dnb.co.uk",
-      "dnb.com",
-      "dollargeneral.com",
-      "engadget.com",
-      "espn.com",
-      "eventbrite.com",
-      "filson.com",
-      "flyfrontier.com",
-      "formula1.com",
-      "geizhals.de",
-      "gizmodo.com",
-      "gladiatorgarageworks.com",
-      "harborfreight.com",
-      "hopwtr.com",
-      "jdsports.com",
-      "kkrt.com",
-      "lenscrafters.com",
-      "livewithkellyandmark.com",
-      "madewell.com",
-      "mail.yahoo.com",
-      "mazdausa.com",
-      "michaels.com",
-      "milesplit.live",
-      "monsterenergy.com",
-      "newyorker.com",
-      "norton.com",
-      "pandora.com",
-      "payment.nba.com",
-      "porsche.com",
-      "qobuz.com",
-      "rivals.com",
-      "soundcloud.com",
-      "spotify.com",
-      "subway.com",
-      "techcrunch.com",
-      "ticketmaster.*",
-      "tidal.com",
-      "tirerack.com",
-      "twitter.com",
-      "uber.com",
-      "ubereats.com",
-      "usaa.com",
-      "vimeo.com",
-      "visible.com",
-      "weather.com",
-      "wunderground.com",
-      "www.yahoo.com",
-      "x.com"
-    ],
-    "selector": "+js(set, Navigator.prototype.globalPrivacyControl, false)",
     "exception": false
   }
 ]
