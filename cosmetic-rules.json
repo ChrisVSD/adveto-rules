@@ -138298,6 +138298,13 @@
   },
   {
     "domains": [
+      "deadline.com"
+    ],
+    "selector": "[data-pmc-adm-ad-id]",
+    "exception": false
+  },
+  {
+    "domains": [
       "totalprosports.com"
     ],
     "selector": "[data-stn-player=\"n2psbctm\"]",
@@ -139020,6 +139027,13 @@
       "yahoo.com"
     ],
     "selector": "[data-content=\"Advertisement\"]",
+    "exception": false
+  },
+  {
+    "domains": [
+      "autos.yahoo.com"
+    ],
+    "selector": "[data-pw=\"top-center-ad\"]",
     "exception": false
   },
   {
@@ -154909,20 +154923,6 @@
       "gamcore.com"
     ],
     "selector": ".item:has(> [href^=\"/games/fuckyou/\"])",
-    "exception": false
-  },
-  {
-    "domains": [
-      "gamcore.com"
-    ],
-    "selector": ".row > .d-md-block",
-    "exception": false
-  },
-  {
-    "domains": [
-      "69games.xxx"
-    ],
-    "selector": "[class^=\"leaderboard\"]",
     "exception": false
   }
 ]
